@@ -20,7 +20,7 @@ Noted on B:
 - Spy mission is timed. I don't mind the ORA version lacking a timer, for what it's worth.
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but these bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR begins autocreation 100 moments (~5min) after a Refinery is built, not 60s after the LST reinforcements.
-- The USSR makes some use of a Minelayer.
+- The USSR makes some use of a Minelayer on A & C.
 
 Noted on A:
 - USSR can decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
