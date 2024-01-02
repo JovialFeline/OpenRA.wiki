@@ -11,7 +11,7 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 - Air units, Allied artillery, and infantry seem weak for the cost. I don't miss that aspect.
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
-- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap.
+- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this.
 
 # Allies
 
@@ -139,4 +139,11 @@ Noted on B:
 - Like a lot of structures, the Allied Barracks and nearby power plants are flagged for sale when health is low.
 - No timer until the Construction Yard is killed/captured, or until Soviets move west of that base. With the Barracks' sale flag, this seems intended to prevent the Soviets from producing infantry without an active timer.
 - If the timer has already started, its time can be reset from the other start event. Oops.
-- The game insists that you build a Power Plant as a prerequisite, despite obviously having power.
+
+## 11 (Sunk Costs)
+Noted on A:
+- Greece has a Chinook full of Rocket Soldiers unload near an ore patch. It's reinforced at 405 moments.
+- Another Chinook unloads Engineers that seek unit producers. It's reinforced at 660 moments.
+- Two Minelayers can appear to mine the eastmost ore patch.
+- Two money crates on the small NW island. Easily grabbed by paratroopers once they're sighted (if the plane chooses a good path anyway).
+- Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
