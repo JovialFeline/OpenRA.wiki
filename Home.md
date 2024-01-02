@@ -11,7 +11,7 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 - Air units, Allied artillery, and infantry seem weak for the cost. I don't miss that aspect.
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
-- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example.
+- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap.
 
 # Allies
 
