@@ -4,7 +4,7 @@ I want to omit things that are done differently for ease of coding/maintenance (
 
 Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 speed by my reckoning, which seems the basis for OpenRA's speed. While the guides and editor may note the time span as 6s, this appears to be measured at the (painfully slow) 3/7 speed.
 
-## General
+# General
 - Fire sale behavior is often missing from ORA.
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
 - On the other hand, dogs with Area Guard orders have [a wide guard range](https://github.com/JovialFeline/OpenRA/assets/4985264/14aa964a-46ab-4728-9310-78bfb8833114) covering ~9 cells (though the range says 7).
@@ -13,9 +13,9 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
 - Not a map script thing, but the AI tends to have idle units defend their structures when under attack. Soviet-02 works as an example.
 
-## Allies
+# Allies
 
-### 03 (Dead End)
+## 03 (Dead End)
 Noted on B:
 
 - Heal crate under Forward Command (`FCOM`).
@@ -24,7 +24,7 @@ Noted on B:
 - The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to the barrels through waypoints, instead of pathing to the road for speed.
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
 
-### 05 (Tanya's Tale)
+## 05 (Tanya's Tale)
 - The Spy's mission is timed. I don't mind its absence in ORA, for what it's worth.
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but these bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR begins autocreation 100 moments (or ~300s) after a Refinery is built, not 60s after the LSTs reinforce.
@@ -39,33 +39,33 @@ Noted on A:
 Noted on B:
 - Paratroopers, and an LST landing group (Waypoint 49).
 
-### 06 (Iron Curtain Infiltration)
+## 06 (Iron Curtain Infiltration)
 Noted on A:
 - While not scripted (within the map anyway), infiltrating the Radar Dome grants vision from dog patrols. Handy.
 - A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. Units with Hunt orders often stop hitting structures to defend themselves.
 - "First objective met" speech upon infiltration. There's also a speech upon failure.
 
-### 07
+## 07 (Sunken Treasure)
 - Lots of differences. I'd like to patch up the difficulty on the ORA version and call it a day.
 
-### 08 (Protect the Chronosphere)
+## 08 (Protect the Chronosphere)
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
 - Autocreation does not begin until 40 moments after USSR has built a Refinery. USSR doesn't start constructing buildings until 40 moments after Greece has deployed their Construction Yard. Construction can also start if the USSR base is attacked.
 - The `MISS` on the island can't be repaired/captured, though there is a trigger to send Longbow teams (from England) at the Soviets if it's done. I'm told this was enabled in the remaster.
 
-### 09 (Extract Kosygin)
+## 09 (Extract Kosygin)
 Noted on B:
 - Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This was relaxed.
 - The dogs ordered to hunt Kosygin may require force-fire to kill, because reasons.
 - USSR does not treat Kosygin as an enemy, but Turkey's dogs certainly do.
 
-### 10a (Suspicion)
+## 10a (Suspicion)
 - Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). ORA truck seems to have a custom ID but no such patrol. This seems intentional because the starting position is way different.
 - A V2 duo is ordered to attack the tree at Waypoint 26. Maybe as a hint toward the tree path in the corner?
 - The mines near the command center do scratch damage at best to the Missile Silos and command center. In the ORA version, it's possible for the mine detonations to destroy one and trigger defeat.
 
-### 10b (Evidence)
+## 10b (Evidence)
 - It's possible for the incoming Mammoth Tanks to attack before they've halted with Sleep orders.
 - Speaking of, the tanks coming in at all is a difference.
 - Engineers are team GoodGuy and can't trigger Tanya (or anything other than consoles), which ended an already unfortunate run.
@@ -74,29 +74,29 @@ Noted on B:
 - Whatever system they have to queue speeches (and delay the mission's end) is extra obvious here at the end. Works great.
   - "Control center deactivated. Objective met. Mission accomplished."
 
-## Soviets
+# Soviets
 
-### 01 (Lesson In Blood)
+## 01 (Lesson In Blood)
 - The house just north of the flare spawns civilians when attacked, just as the "Hay House" does.
   - Civilians fleeing houses are also ordered to hunt infantry.
 - A paradrop is done if USSR loses five units. If the total becomes ten, _another_ paradrop is done.
 
-### 02 (Guard Duty)
+## 02 (Guard Duty)
 Noted on A:
 - The bridge guy doesn't commit to crossing on his own, but I may prefer the ORA version.
 - The Allies have a fire sale once all structures are lost.
 - Trivia but there are unused LST teams that unload at the beaches near the Soviet base. They could be fun to enable for a Hard addition alongside other things.
 
-### 03 (Covert Cleanup)
+## 03 (Covert Cleanup)
 - Dogs aren't nearly as quick and likely to kill the spy early. In ORA, the dogs are able to reach him as he runs from the first church.
 - Some Allied soldiers are easier to bait because of Area Guard orders.
 
-### 04 (Behind The Lines)
+## 04 (Behind The Lines)
 Noted on A:
 - There's a bit more to the help called by civilians (who must escape to call it), including an APC and Chinook both full of Rocket Soldiers. The help is skipped if the Radar Dome has been killed.
 - Among other things, killing the Radar Dome will reinforce an APC full of Rifle Infantry that unloads near it.
 
-### 05 (Distant Thunder)
+## 05 (Distant Thunder)
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
@@ -108,16 +108,16 @@ Noted on A:
   - A Thief pair also tried their thing while I was still waiting on the MCV's LST. Heh.
 - Speech for the Radar Dome capture ("First objective met") and clearing of Allies ("Second objective met").
 
-### 07 (Core of the Matter)
+## 07 (Core of the Matter)
 - The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
-- The Flame Turrets spring up once all the coolant stations are used.
+- The Flame Towers spring up once all the coolant stations are used.
 - If the starting soldiers all die **at any point**, the mission fails.
 - The intro's timing is less forgiving.
 - The Rocket Soldiers can move behind the second barrel cluster once their first trap blows up.
 - Both hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Mobbing Tanya with dogs is trickier, but doable.
-- The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes).
+- The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. [Each explosion cuts the mission timer](https://github.com/JovialFeline/OpenRA/assets/4985264/ea69964c-7733-427b-82cd-6c2883b91e71) by 50 moments (or 5 in-game minutes).
 
-### 08 (Elba Island)
+## 08 (Elba Island)
 Noted on B:
 - At certain points, civilians can head to beaches and drop flares for reinforcements.
