@@ -1,4 +1,4 @@
-Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a deep dive. This is not a to-do list either, but might be handy if/when an overhaul is done.
+Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a deep dive. This is not a to-do list either (because at least some of these differences are intended), but might be handy if/when an overhaul is done.
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
@@ -11,7 +11,7 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 - Air units, Allied artillery, and infantry seem weak for the cost. I don't miss that aspect.
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
-- Not a map script thing, but the AI tends to have idle units defend their structures when under attack. Soviet-02 works as an example.
+- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example.
 
 # Allies
 
@@ -26,13 +26,14 @@ Noted on B:
 
 ## 05 (Tanya's Tale)
 - The Spy's mission is timed. I don't mind its absence in ORA, for what it's worth.
+  - This countdown will keep going until Tanya leaves the map, oddly enough.
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but these bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR begins autocreation 100 moments (or ~300s) after a Refinery is built, not 60s after the LSTs reinforce.
 - USSR makes some use of a Minelayer on A & C.
 
 Noted on A:
 - USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
-- A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first. All the plants in that area will detonate.
+- A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first. [All the plants in that area will detonate.](https://github.com/JovialFeline/OpenRA/assets/4985264/bc024e01-8264-4732-8cd7-496b649a74eb)
 - More than one soldier wave makes its way to Tanya.
 - There's a (pointless?) Chinook reinforcement if the Radar Dome is captured. It's the same Chinook reinforced when Tanya kills all the SAM Sites.
 
@@ -113,11 +114,29 @@ Noted on A:
 - The Flame Towers spring up once all the coolant stations are used.
 - If the starting soldiers all die **at any point**, the mission fails.
 - The intro's timing is less forgiving.
-- The Rocket Soldiers can move behind the second barrel cluster once their first trap blows up.
+- [The Rocket Soldiers can move behind the second barrel cluster](https://github.com/JovialFeline/OpenRA/assets/4985264/14287033-0a74-461f-8d8d-738200fd7bbb) once their first trap blows up.
 - Both hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Mobbing Tanya with dogs is trickier, but doable.
 - The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. [Each explosion cuts the mission timer](https://github.com/JovialFeline/OpenRA/assets/4985264/ea69964c-7733-427b-82cd-6c2883b91e71) by 50 moments (or 5 in-game minutes).
 
 ## 08 (Elba Island)
 Noted on B:
-- At certain points, civilians can head to beaches and drop flares for reinforcements.
+- At certain points, civilians can head to beaches and drop flares for reinforcements. This was replaced with LST reinforcements.
+- The Church will spawn civilians when first attacked rather than an ambush.
+- The Allies use a trio of Minelayers.
+- Germany will often train a Thief duo alongside some rifles. Greece trains some as well.
+- Greece will sometimes train Flamethrowers, because reasons.
+
+## 09 (Liability Elimination)
+- After 140 moments, an Allied APC will reinforce from the northern edge to unload near Forward Command. The unloaded Engineers have orders to capture nearby structures.
+- Germany's base is set up by an MCV from the north, rather than set as a pre-built.
+- Greece will produce some tanks and infantry.
+- Greece makes use of a Minelayer, especially along the NE bridge. The bridge mines are pre-placed in ORA.
+- The truck can be cheesed with parabombs or paratroopers.
+
+## 10 (Overseer)
+(Smitty and pchote have covered other details.)
+- Like a lot of structures, the Allied Barracks and nearby power plants are flagged for sale when health is low.
+- No timer until the Construction Yard is killed/captured, or until Soviets move west of that base. With the Barracks' sale flag, this seems intended to prevent the Soviets from producing infantry without an active timer.
+- If the timer has already started, its time can be reset from the other start event. Oops.
+- The game insists that you build a Power Plant as a prerequisite, despite obviously having power.
