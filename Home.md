@@ -147,3 +147,43 @@ Noted on A:
 - Two Minelayers can appear to mine the eastmost ore patch.
 - Two money crates on the small NW island. Easily grabbed by paratroopers once they're sighted (if the plane chooses a good path anyway).
 - Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
+
+# Counterstrike (Allies)
+
+## Sarin Gas 2: Down Under
+- The Flame Towers' range is a bit tighter.
+- Three infantry from the first intersection would normally rush the start area. ORA simply has two pre-placed units at the start.
+- No officer in the NW-most console area.
+- Tanya idly yells in her cell and it's dumb/great.
+- After the Spy is done with their truck, the investigating dog does this:
+  - Move to the truck and play a whine sound.
+  - After 3 moments, play an anger sound and move to Waypoint 8.
+  - Once settled, the dog is given Area Guard orders. If an enemy approaches within ~9 cells, the dog will basically attack-move to their position. This means the dog can be lured by rifles that move close enough to trigger the gas room reveal.
+- The Grenadiers in the gas room are killed in stages. The NE group is the first, followed by SW, NW, and SE.
+- The hangar Tesla Coils persist unlike the previous ones (and give a rare opportunity to see an Attack Dog zapped).
+- The non-Tanya prisoner:
+  - The prisoners are guarded by dogs.
+  - Once Greece is close enough to the prisoners, the nearby General is ordered to shoot the explosive barrels and begin executions. As the barrels explode, the nearby troops will hunt.
+  - Executions are done as the General walks through the cells counterclockwise. A suppressed gunshot sound will trigger as the prisoner falls dead. (This feels odd when he uses a wimpy civilian pistol for self-defense later).
+  - Stopping the executions before the Medic or Spy die is easier if Tanya is freed first. The dogs here do _not_ have Area Guard orders and will only be alerted when in close range.
+- The hijacked Mammoth:
+  - Like the Spy truck, it's an enemy unit given orders.
+  - Once the Mammoth is ready to ram the Flame Towers, the Soviet infantry in that hall are ordered to patrol toward the same goal. Most will be wiped out by the explosions that follow.
+  - After the Mammoth drives into the Flame Towers and explodes, the scientist truck is quietly destroyed. (If the scientist happens to be inside the truck at this point, they will be ejected.) If the truck is used to blow up the towers, the Mammoth and its factory are also blown up.
+- The Scientist rescue:
+  - When the nearby General is shot, the firing squad is given hunt orders. If Allied soldiers are close enough, the squad may ignore the scientist.
+  - The truck will face its back to the Scientist as it loads, like an APC. It's goofy.
+  - The truck is not flagged to ignore enemies, unlike the Spy's Mammoth. Soviet attacks can cause the truck to abort its orders to scatter from damage.
+- Sound effects:
+  - Hissing sound as the gas trap is triggered.
+  - Power up sound (BLEEP9) as the Tesla Coils are built.
+  - Angry computer bleep (BLEEP5) when self-destruct consoles are used.
+  - Scientist's "Okay" when rescued.
+
+# Counterstrike (Soviets)
+
+## Soviet Soldier Volkov & Chitzkoi
+- The attackers from Greece insist on running past the Soviets' armor to focus on structures. None of my vehicles took damage while handling Volkov.
+- Paradropped soldiers can be harmed while airborne in RA '96, and the barrels in the northwest corner illustrate this.
+- The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
+- Victory can be achieved by destroying all of Greece.
