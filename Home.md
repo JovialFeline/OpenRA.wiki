@@ -7,11 +7,13 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 # General
 - Fire sale behavior is often missing from ORA.
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
-- On the other hand, dogs with Area Guard orders have [a wide guard range](https://github.com/JovialFeline/OpenRA/assets/4985264/14aa964a-46ab-4728-9310-78bfb8833114) covering ~9 cells (though the range says 7).
+- On the other hand, dogs with Area Guard orders have [a wide guard range](https://github.com/JovialFeline/OpenRA/assets/4985264/14aa964a-46ab-4728-9310-78bfb8833114) covering ~9 cells. (The rules have it set to 7 but this might be calculated differently.)
 - Air units, Allied artillery, and infantry seem weak for the cost. I don't miss that aspect.
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
 - Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this.
+- Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
+- A niche thing, but the Medic can heal through concrete walls. The ORA one has their "bullets" blocked.
 
 # Allies
 
@@ -57,19 +59,19 @@ Noted on B:
 
 ## 09 (Extract Kosygin)
 Noted on B:
-- Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This was relaxed.
+- Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This felt relaxed.
 - The dogs ordered to hunt Kosygin may require force-fire to kill, because reasons.
 - USSR does not treat Kosygin as an enemy, but Turkey's dogs certainly do.
 
 ## 10a (Suspicion)
 - Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). ORA truck seems to have a custom ID but no such patrol. This seems intentional because the starting position is way different.
 - A V2 duo is ordered to attack the tree at Waypoint 26. Maybe as a hint toward the tree path in the corner?
-- The mines near the command center do scratch damage at best to the Missile Silos and command center. In the ORA version, it's possible for the mine detonations to destroy one and trigger defeat.
+- The command center isn't repaired when damaged (but the anti-personnel mines also do less damage to the structures).
 
 ## 10b (Evidence)
 - It's possible for the incoming Mammoth Tanks to attack before they've halted with Sleep orders.
 - Speaking of, the tanks coming in at all is a difference.
-- Engineers are team GoodGuy and can't trigger Tanya (or anything other than consoles), which ended an already unfortunate run.
+- Engineers are team GoodGuy and can't trigger Tanya (or anything other than consoles), which ended a run that was already unfortunate.
 - Dogs' guard range can make a Spy feel useless for scouting unless friendly rifles are nearby.
 - Enemy infantry can block a Spy from entering their cell.
 - Whatever system they have to queue speeches (and delay the mission's end) is extra obvious here at the end. Works great.
@@ -82,7 +84,7 @@ Noted on B:
   - Civilians fleeing houses are also ordered to hunt infantry.
 - A paradrop is done if USSR loses five units. If the total becomes ten, _another_ paradrop is done.
 
-## 02 (Guard Duty)
+## 02 (The Thin Red Line)
 Noted on A:
 - The bridge guy doesn't commit to crossing on his own, but I may prefer the ORA version.
 - The Allies have a fire sale once all structures are lost.
@@ -97,7 +99,7 @@ Noted on A:
 - There's a bit more to the help called by civilians (who must escape to call it), including an APC and Chinook both full of Rocket Soldiers. The help is skipped if the Radar Dome has been killed.
 - Among other things, killing the Radar Dome will reinforce an APC full of Rifle Infantry that unloads near it.
 
-## 05 (Distant Thunder)
+## 05 (Khalkis Island/Distant Thunder)
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
@@ -188,3 +190,11 @@ Noted on A:
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
 - Victory can be achieved by destroying all of Greece.
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
+
+# Aftermath (Allies)
+
+## Production Disruption
+- The Demo Truck is noticeably weaker in '96, but the second Flame Tower should be damaged enough to finish with Rocket Soldiers.
+- All of USSR is triggered to hunt once Greece moves within the USSR base walls, though the shifting can mess with this.
+- Destroying the USSR's Forward Command will destroy the above hunt trigger, and the Allies will send more paratroopers.
+- Destroying the SAM Sites will trigger an Allied bombing run.
