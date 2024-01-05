@@ -1,19 +1,24 @@
-Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a deep dive. This is not a to-do list either (because at least some of these differences are intended), but might be handy if/when an overhaul is done.
+Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a deep dive. This is not a to-do list either (because at least some of these things have been intentionally changed or left out), but might be handy if/when an overhaul is done.
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
 Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 speed by my reckoning, which seems the basis for OpenRA's speed. While the guides and editor may note the time span as 6s, this appears to be measured at the (painfully slow) 3/7 speed.
 
 # General
-- Fire sale behavior is often missing from ORA.
+- [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
-- On the other hand, dogs with Area Guard orders have [a wide guard range](https://github.com/JovialFeline/OpenRA/assets/4985264/14aa964a-46ab-4728-9310-78bfb8833114) covering ~9 cells. (The rules have it set to 7 but this might be calculated differently.)
-- Air units, Allied artillery, and infantry seem weak for the cost. I don't miss that aspect.
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/1569a89d-f9cb-445d-a4b8-75c83a4fb7db
+  - On the other hand, dogs with Area Guard orders have a wide guard range covering ~9 cells. (The rules have it set to 7 but the calculations may be different than in ORA.)
+
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
 - Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this.
-- Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
-- A niche thing, but the Medic can heal through concrete walls. The ORA one has their "bullets" blocked.
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
+  - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
+
+- The Medic can heal through concrete walls. Doesn't come up much because their range is rough anyway. The ORA one has their "bullets" blocked.
 
 # Allies
 
@@ -35,7 +40,10 @@ Noted on B:
 
 Noted on A:
 - USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
-- A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first. [All the plants in that area will detonate.](https://github.com/JovialFeline/OpenRA/assets/4985264/bc024e01-8264-4732-8cd7-496b649a74eb)
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/172156a0-6316-41fe-8310-00535d36d3e5
+  - A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first.
+
 - More than one soldier wave makes its way to Tanya.
 - There's a (pointless?) Chinook reinforcement if the Radar Dome is captured. It's the same Chinook reinforced when Tanya kills all the SAM Sites.
 
@@ -107,23 +115,30 @@ Noted on A:
 - Greece will reinforce an APC from the northern road 100 moments after its unit producers are lost. This APC is full of Engineers with orders to capture buildings near their unload point.
   - If Greece's Construction Yard was captured, the APC will move toward it and unload there.
   - If Greece still has their Construction Yard, the APC will move toward the player's start to unload.
-- The MCV reinforcement is a bit less straightforward and comes from the starting road.
+- The second USSR MCV comes from the starting road.
   - A Thief pair also tried their thing while I was still waiting on the MCV's LST. Heh.
 - Speech for the Radar Dome capture ("First objective met") and clearing of Allies ("Second objective met").
 
 ## 07 (Core of the Matter)
 - The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
-- The Flame Towers spring up once all the coolant stations are used.
-- If the starting soldiers all die **at any point**, the mission fails.
+- The Flame Towers near Tanya spring up once all the coolant stations are used.
+- If the starting USSR soldiers all die **at any point**, the mission fails.
 - The intro's timing is less forgiving.
-- [The Rocket Soldiers can move behind the second barrel cluster](https://github.com/JovialFeline/OpenRA/assets/4985264/14287033-0a74-461f-8d8d-738200fd7bbb) once their first trap blows up.
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/6f2ef02c-021e-4d84-aa7f-6dacdde8267f
+  - The Rocket Soldiers can move behind the second barrel cluster once their first trap blows up.
+
 - Both hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Mobbing Tanya with dogs is trickier, but doable.
-- The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. [Each explosion cuts the mission timer](https://github.com/JovialFeline/OpenRA/assets/4985264/ea69964c-7733-427b-82cd-6c2883b91e71) by 50 moments (or 5 in-game minutes).
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/6d143800-c055-4bcb-b5b0-93f2e780fda5
+  - The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes).
 
 ## 08 (Elba Island)
 Noted on B:
-- At certain points, civilians can head to beaches and drop flares for reinforcements. This was replaced with LST reinforcements.
+- https://github.com/JovialFeline/OpenRA/assets/4985264/c616f493-cf31-425f-815d-49bb80f5b21c
+  - The LST reinforcements are brought in by civilians that can head to beaches and drop signal flares.
+
 - The Church will spawn civilians when first attacked rather than an ambush.
 - The Allies use a trio of Minelayers.
 - Germany will often train a Thief duo alongside some rifles. Greece trains some as well.
@@ -153,7 +168,7 @@ Noted on A:
 # Counterstrike (Allies)
 
 ## Sarin Gas 2: Down Under
-- The Flame Towers' range is a bit tighter.
+- The Flame Towers' tighter range (v. ORA) means wall hugging is less necessary near the start.
 - Three infantry from the first intersection would normally rush the start area. ORA simply has two pre-placed units at the start.
 - No officer in the NW-most console area.
 - Tanya idly yells in her cell and it's dumb/great.
@@ -193,8 +208,18 @@ Noted on A:
 
 # Aftermath (Allies)
 
+## Monster Tank Madness
+- The V2 by the Sub Pen doesn't do much.
+- Simple "Objective met" speeches for Demetri's rescue and the infiltration.
+- If the Allied Barracks is destroyed (or sold), a Spy duo is reinforced with a Chinook to make the mission still doable.
+- Once Demetri is evacuated:
+  - Soviets reinforce paratroopers at Waypoint 43, near the west end of the Allies' base.
+  - A flare is dropped at Waypoint 46, by the Radar Dome.
+  - Greece's reinforcements are 4 Medium Tanks, 2 Artillery, and 2 Chrono Tanks. ORA gives 2 Light Tanks, 1 Medium Tank, 2 Artillery. The idle civilians from the hospital can [block them sometimes and cause oddities](https://github.com/JovialFeline/OpenRA/assets/4985264/bd2c7f34-913b-491b-8a91-115bd0f5c0fc).
+  - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
+
 ## Production Disruption
-- The Demo Truck is noticeably weaker in '96, but the second Flame Tower should be damaged enough to finish with Rocket Soldiers.
-- All of USSR is triggered to hunt once Greece moves within the USSR base walls, though the shifting can mess with this.
+- The Demo Truck is noticeably weaker in '96, but the second Flame Tower can sometimes be damaged enough to finish with Rocket Soldiers.
+- All of USSR is triggered to hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
 - Destroying the USSR's Forward Command will destroy the above hunt trigger, and the Allies will send more paratroopers.
 - Destroying the SAM Sites will trigger an Allied bombing run.
