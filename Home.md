@@ -221,5 +221,5 @@ Noted on A:
 ## Production Disruption
 - The Demo Truck is noticeably weaker in '96, but the second Flame Tower can sometimes be damaged enough to finish with Rocket Soldiers.
 - All of USSR is triggered to hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
-- Destroying the USSR's Forward Command will destroy the above hunt trigger, and the Allies will send more paratroopers.
+- Destroying the USSR's Forward Command will destroy the above hunt trigger, begin a fire sale, and drop more Allied paratroopers north of the bridge.
 - Destroying the SAM Sites will trigger an Allied bombing run.
