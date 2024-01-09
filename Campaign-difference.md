@@ -1,4 +1,4 @@
-Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a deep dive. This is not a to-do list either (because at least some of these things have been intentionally changed or left out), but might be handy if/when an overhaul is done.
+Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a proper deep dive. This is not a to-do list either (because at least some of these things have been intentionally changed or left out), but might be handy if/when an overhaul is done.
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
