@@ -1,4 +1,4 @@
-Notes made during a replay of RA '96, of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a proper deep dive. This is not a to-do list either (because at least some of these things have been intentionally changed or left out), but might be handy if/when an overhaul is done.
+Notes made during an RA '96 replay of differences between the campaign and what's in OpenRA. There is occasional poking in a map editor if something catches my interest, but this is not a proper deep dive. This is not a to-do list either (because at least some of these things have been intentionally changed or left out), but might be handy if/when an overhaul is done.
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
@@ -207,6 +207,12 @@ Noted on A:
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
 
 # Aftermath (Allies)
+
+## In the Nick of Time
+- Civilians galore. They do little but provide incidental vision.
+- The scientists reinforce from their hiding place when the structure is attacked or infiltrated, rather than approached.
+- The northern Chinook is triggered by destroying some barrels rather than hitting a footprint.
+- USSR uses Allied anti-vehicle mines. These don't get tripped by infantry.
 
 ## Monster Tank Madness
 - The V2 by the Sub Pen doesn't do much.
