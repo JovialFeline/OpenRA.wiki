@@ -13,7 +13,7 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 
 - Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
-- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this.
+- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this, while Demolish does.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
   - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
@@ -22,9 +22,13 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
 
 # Allies
 
+## 02 (Five to One)
+- The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission seems to do a similar thing for the same reason.
+- BadGuy, owner of the convoy path guards, will hunt along with USSR once the Soviet base is destroyed.
+- Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
+
 ## 03 (Dead End)
 Noted on B:
-
 - Heal crate under Forward Command (`FCOM`).
 - Different paratrooper setups (like `E1`, `E2`, `E2`), but this difference is small potatoes to Tanya.
 - The "sabotage" capture can mean picking two buildings to capture, or capturing and selling one for infantry to weaken structures first.
