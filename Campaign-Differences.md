@@ -38,8 +38,7 @@ Noted on B:
 ## 05 (Tanya's Tale)
 - The Spy's mission is timed. I don't mind its absence in ORA, for what it's worth.
   - This countdown will keep going until Tanya leaves the map, oddly enough.
-- Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but these bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
-- USSR begins autocreation 100 moments (or ~300s) after a Refinery is built, not 60s after the LSTs reinforce.
+- Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but the A & C bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR makes some use of a Minelayer on A & C.
 
 Noted on A:
@@ -52,7 +51,13 @@ Noted on A:
 - There's a (pointless?) Chinook reinforcement if the Radar Dome is captured. It's the same Chinook reinforced when Tanya kills all the SAM Sites.
 
 Noted on B:
+- USSR begins autocreation 100 moments (or ~300s) after a Refinery is built, not 60s after the LSTs reinforce.
 - Paratroopers, and an LST landing group (Waypoint 49).
+
+Noted on C:
+- Freeing Tanya is less bombastic than A/B. She does not go on a rampage inside the prison or blow it up, but simply leaves.
+- Tanya can attract the (unscripted) attention of some idle USSR vehicles if she attacks the prison. The nearby SAM Sites don't have this problem because they're owned by BadGuy.
+- 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the base's Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
 Noted on A:
