@@ -60,10 +60,15 @@ Noted on C:
 - 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the base's Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
+- The first Soviet base is owned by BadGuy. Since they also own the dog patrols by the Soviet Tech Centers, the Radar Dome's infiltration makes those patrols share vision. Handy.
+- Greece starts with 8500 in cash, not 5000.
+- "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
+
 Noted on A:
-- While not scripted (within the map anyway), infiltrating the Radar Dome grants vision from dog patrols. Handy.
-- A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. Units with Hunt orders often stop hitting structures to defend themselves.
-- "First objective met" speech upon infiltration. There's also a speech upon failure.
+- A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. Units with just Hunt orders often stop hitting structures to defend themselves.
+
+Noted on B:
+- Most tanks in '96 would roll through mass infantry with glee, but the Soviet tank by the starting area has Sticky orders.
 
 ## 07 (Sunken Treasure)
 - Lots of differences. I'd like to patch up the difficulty on the ORA version and call it a day.
@@ -71,7 +76,7 @@ Noted on A:
 ## 08 (Protect the Chronosphere)
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
-- Autocreation does not begin until 40 moments after USSR has built a Refinery. USSR doesn't start constructing buildings until 40 moments after Greece has deployed their Construction Yard. Construction can also start if the USSR base is attacked.
+- Autocreation does not begin until 40 moments after USSR has built a Refinery. USSR doesn't start constructing buildings until 40 moments after Greece has "built" their Construction Yard. Construction can also start if the USSR base is attacked.
 - The `MISS` on the island can't be repaired/captured, though there is a trigger to send Longbow teams (from England) at the Soviets if it's done. I'm told this was enabled in the remaster.
 
 ## 09 (Extract Kosygin)
