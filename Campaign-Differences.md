@@ -2,7 +2,7 @@ Notes made during an RA '96 replay of differences between the campaign and what'
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
-Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 speed by my reckoning, which seems the basis for OpenRA's speed. While the guides and editor may note the time span as 6s, this appears to be measured at the (painfully slow) 3/7 speed.
+A timespan note: the word "moment" is used to talk about triggers and timers. At Red Alert's usual 5/7 speed, which seems the basis for OpenRA's own speed, each moment is 3 real-world seconds long (by my reckoning). While the original guides and editors note the span as 6s, that appears to be measured at the painfully slow 3/7 speed.
 
 # General
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
@@ -19,18 +19,24 @@ Time scale note: a "moment" is 3 real-world seconds at Red Alert's usual 5/7 spe
   - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
 
 - The Medic can heal through concrete walls. Doesn't come up much because their range is rough anyway. The ORA one has their "bullets" blocked.
+- Barrel explosions often trigger a self-destruct of nearby structures as insurance, and some of these are left out in ORA missions. Lesson in Blood (at the church), Sarin Gas 3: Controlled Burn (at the northern base), and Fall of Greece 1: Personal War (at two different power plants) are examples.
+- Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will usually avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
+  - An extreme example of this is an LST that refuses to unload onto a mined beach.
+![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
+
 
 # Allies
 
 ## 02 (Five to One)
 - The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission seems to do a similar thing for the same reason.
-- BadGuy, owner of the convoy path guards, will hunt along with USSR once the Soviet base is destroyed.
+- BadGuy, owner of the convoy path guards, will hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will hunt.
 - Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
+- Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. This gets goofy if he's on the other side of the map because of the fire sale.
 
 ## 03 (Dead End)
 Noted on B:
 - Heal crate under Forward Command (`FCOM`).
-- Different paratrooper setups (like `E1`, `E2`, `E2`), but this difference is small potatoes to Tanya.
+- Different paratrooper setups (like `E1`, `E2`, `E2`), though this difference is small potatoes to Tanya.
 - The "sabotage" capture can mean picking two buildings to capture, or capturing and selling one for infantry to weaken structures first.
 - The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to the barrels through waypoints, instead of pathing to the road for speed.
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
@@ -86,7 +92,7 @@ Noted on B:
 - USSR does not treat Kosygin as an enemy, but Turkey's dogs certainly do.
 
 ## 10a (Suspicion)
-- Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). ORA truck seems to have a custom ID but no such patrol. This seems intentional because the starting position is way different.
+- An enemy Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). The ORA truck seems to have its own ID but no such patrol. This seems intentional because the starting position is way different.
 - A V2 duo is ordered to attack the tree at Waypoint 26. Maybe as a hint toward the tree path in the corner?
 - The command center isn't repaired when damaged (but the anti-personnel mines also do less damage to the structures).
 
