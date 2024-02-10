@@ -185,8 +185,8 @@ Noted on A:
 - Tanya is required for Stavros to have a chance, but her death itself does not trigger defeat. This is consistent with some other expansion missions like Sarin Gas 2: Down Under or Time Flies. In Negotiations, she is permitted to die once reinforcements arrive. On the other hand, defeat is triggered by her death at any time in Caught in the Act. It depends on the author, I guess. _\*shrug\*_
 - The two Mammoth Tanks waiting near the beach (Waypoint 43) have Sticky orders. The ORA ones can be provoked into hunting by the USSR nuke dropped nearby.
 - The island is not as fancy.
-- The power plant by the southern Tesla Coil is not triggered to self-destruct when the nearby barrels explode. BadGuy, the coil's owner, also doesn't start a fire sale once they have low power.
-- England does not start a fire sale once their Allied Barracks is lost.
+- The power plant by the southern Tesla Coil is triggered to self-destruct when the nearby barrels explode. BadGuy, owner of the plant and coil, starts a fire sale once they have low power.
+- England starts a fire sale once their Allied Barracks is lost.
 
 ## Sarin Gas 2: Down Under
 - The Flame Towers' tighter range (v. ORA) means wall hugging is less necessary near the start.
