@@ -181,11 +181,19 @@ Noted on A:
 
 # Counterstrike (Allies)
 
+## Fall of Greece 1: Personal War
+- Tanya is required for Stavros to have a chance, but her death itself does not trigger defeat. This is consistent with some other expansion missions like Sarin Gas 2: Down Under or Time Flies. In Negotiations, she is permitted to die once reinforcements arrive. On the other hand, defeat is triggered by her death at any time in Caught in the Act. It depends on the author, I guess. _\*shrug\*_
+- The two Mammoth Tanks waiting near the beach (Waypoint 43) have Sticky orders. The ORA ones can be provoked into hunting by the USSR nuke dropped nearby.
+- The island is not as fancy.
+- The power plant by the southern Tesla Coil is not triggered to self-destruct when the nearby barrels explode. BadGuy, the coil's owner, also doesn't start a fire sale once they have low power.
+- England does not start a fire sale once their Allied Barracks is lost.
+
 ## Sarin Gas 2: Down Under
 - The Flame Towers' tighter range (v. ORA) means wall hugging is less necessary near the start.
 - Three infantry from the first intersection would normally rush the start area. ORA simply has two pre-placed units at the start.
 - No officer in the NW-most console area.
 - Tanya idly yells in her cell and it's dumb/great.
+- As in Fall of Greece 1: Personal War, her death in the original mission does not matter.
 - After the Spy is done with their truck, the investigating dog does this:
   - Move to the truck and play a whine sound.
   - After 3 moments, play an anger sound and move to Waypoint 8.
