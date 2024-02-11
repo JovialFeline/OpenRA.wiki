@@ -5,40 +5,60 @@ I want to omit things that are done differently for ease of coding/maintenance (
 A timing note: the word "moment" is used to talk about triggers and timers. At Red Alert's usual 5/7 speed, which seems the basis for OpenRA's own speed, each moment is 3 real-world seconds long (by my reckoning). While the original guides and editors note the span as 6s, that appears to be measured at the painfully slow 3/7 speed.
 
 # General
+## AI Behavior
+- The AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. `soviet-02` works as an example. Source code for this [can be viewed here](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TECHNO.CPP#L5007).
+  - This can have unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap.
+  - Structures with weapons won't call for help.
+  - Attacks by aircraft, defense structures, or dead units don't trigger this.
+  - Demolish can trigger a response.
+- As in Tiberian Dawn, heavy vehicles will often attempt to crush infantry [if conditions allow for it](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/UNIT.CPP#L1186).
+  - This includes Ore Trucks, which are sometimes triggered to Hunt (by fire sales in particular).
+- Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will usually avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
+  - An extreme example of this is an LST that refuses to unload onto a mined beach.
+![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
+
+## Scripted Stuff
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
+- Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
+
+- https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
+  - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
+
+- Barrel explosions often trigger a self-destruct of nearby structures as insurance, and some of these are left out in ORA missions. Lesson in Blood (at the church), Sarin Gas 3: Controlled Burn (at the northern base), and Fall of Greece 1: Personal War (at two different power plants) are examples.
+
+## Unit Differences
+
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/1569a89d-f9cb-445d-a4b8-75c83a4fb7db
   - On the other hand, dogs with Area Guard orders have a wide guard range covering ~9 cells. (The rules have it set to 7 but the calculations may be different than in ORA.)
 
-- Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
 - SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
-- Not a map script thing, but the AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. Soviet-02 works as an example. This sometimes has unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap. Air units and defense structures don't seem to trigger this, while Demolish does.
-
-- https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
-  - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
-
 - The Medic can heal through concrete walls. Doesn't come up much because their range is rough anyway. The ORA one has their "bullets" blocked.
-- Barrel explosions often trigger a self-destruct of nearby structures as insurance, and some of these are left out in ORA missions. Lesson in Blood (at the church), Sarin Gas 3: Controlled Burn (at the northern base), and Fall of Greece 1: Personal War (at two different power plants) are examples.
-- Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will usually avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
-  - An extreme example of this is an LST that refuses to unload onto a mined beach.
-![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
-
 
 # Allies
 
 ## 02 (Five to One)
-- The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission seems to do a similar thing for the same reason.
-- The owner of the convoy path guards, BadGuy, will hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will hunt.
+- The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission in ORA seems to do a similar thing for the same reason.
+- The owner of the convoy path guards, BadGuy, will Hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will Hunt.
 - Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
 - Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. This gets goofy if he's on the other side of the map because of the fire sale.
+- No flak units, of course.
 
 ## 03 (Dead End)
+- Doesn't have those neat alarm triggers.
+
+Noted on A:
+- Unlike B, no map reveal when the Radar Dome is captured.
+- The Forward Command's death triggers a self-destruct for the base's power plants. Tanya's Tale (A) does a similar thing later.
+- A pair of soldiers Hunt their way to Tanya at the start. One near Waypoint 12 starts with a Hunt order, and the other at Waypoint 1 is ordered through a trigger (`set1`). The second in ORA basically has Area Guard orders, which is a close match.
+- No Grenadiers unload from the LST.
+
 Noted on B:
-- Heal crate under Forward Command (`FCOM`).
+- Heal crate under the Forward Command.
 - Different paratrooper setups (like `E1`, `E2`, `E2`), though this difference is small potatoes to Tanya.
 - The "sabotage" capture can mean picking two buildings to capture, or capturing and selling one for infantry to weaken structures first.
-- The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to the barrels through waypoints, instead of pathing to the road for speed.
+- The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to barrels through waypoints, instead of using the road for speed.
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
 
 ## 05 (Tanya's Tale)
@@ -47,7 +67,7 @@ Noted on B:
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but the A & C bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR makes some use of a Minelayer on A & C.
 - The speeches for Tanya's freedom and evacuation are oddly different in each map.
-  - A: "Tanya rescued" once the helicopter evacuates her. There is no line for freeing her, which starts the rampage inside the prison.
+  - A: "Tanya rescued" once the helicopter evacuates Tanya. There is no speech triggered by infiltration.
   - B: "Tanya freed" after the prison is infiltrated. There is no speech for her evacuation.
   - C: "Tanya freed" after the prison is infiltrated and "Tanya rescued" for the evacuation.
 - There are some death sounds mixed in with Tanya's shooting rampage.
@@ -68,7 +88,7 @@ Noted on B:
 Noted on C:
 - Freeing Tanya is less bombastic than A/B. She does not go on a rampage inside the prison or blow it up, but simply leaves.
 - Tanya can attract the (unscripted) attention of some idle USSR vehicles if she attacks the prison. The nearby SAM Sites don't have this problem because they're owned by BadGuy.
-- 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the base's Sub Pen is killed/captured before that time.
+- 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
 - The first Soviet base is owned by BadGuy. Since they also own the dog patrols by the Soviet Tech Centers, the Radar Dome's infiltration makes those patrols share vision. Handy.
@@ -93,7 +113,7 @@ Noted on B:
 ## 09 (Extract Kosygin)
 Noted on B:
 - Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This felt relaxed.
-- The dogs ordered to hunt Kosygin may require force-fire to kill, because reasons.
+- Turkey's dogs may require force-fire to kill, because reasons.
 - USSR does not treat Kosygin as an enemy, but Turkey's dogs certainly do.
 
 ## 10a (Suspicion)
@@ -114,7 +134,7 @@ Noted on B:
 
 ## 01 (Lesson In Blood)
 - The house just north of the flare spawns civilians when attacked, just as the "Hay House" does.
-  - Civilians fleeing houses are also ordered to hunt infantry.
+  - Civilians fleeing houses are also ordered to Hunt infantry.
 - A paradrop is done if USSR loses five units. If the total becomes ten, _another_ paradrop is done.
 
 ## 02 (The Thin Red Line)
@@ -204,7 +224,7 @@ Noted on A:
 - Three infantry from the first intersection would normally rush the start area. ORA simply has two pre-placed units at the start.
 - No officer in the NW-most console area.
 - Tanya idly yells in her cell and it's dumb/great.
-- As in Fall of Greece 1: Personal War, her death in the original mission does not matter.
+  - As in Fall of Greece 1: Personal War, her death in the original mission does not trigger defeat.
 - After the Spy is done with their truck, the investigating dog does this:
   - Move to the truck and play a whine sound.
   - After 3 moments, play an anger sound and move to Waypoint 8.
@@ -213,7 +233,7 @@ Noted on A:
 - The hangar Tesla Coils persist unlike the previous ones (and give a rare opportunity to see an Attack Dog zapped).
 - The non-Tanya prisoners:
   - Dogs guard the prisoners. The dogs here do _not_ have Area Guard orders and will only be alerted when in close range.
-  - Once Greece is close enough to the prisoners, the nearby General is ordered to shoot the explosive barrels and begin executions. As the barrels explode, the nearby troops will hunt.
+  - Once Greece is close enough to the prisoners, the nearby General is ordered to shoot the explosive barrels and begin executions. As the barrels explode, the nearby troops will Hunt.
   - Executions are done as the General walks through the cells counterclockwise. A suppressed gunshot sound will trigger as the prisoner falls dead. (This feels odd when he uses a wimpy civilian pistol for self-defense later).
   - Stopping the executions before the Medic or Spy die is easier if Tanya is freed first.
 - The hijacked Mammoth:
@@ -221,7 +241,7 @@ Noted on A:
   - Once the Mammoth is ready to ram the Flame Towers, the Soviet infantry in that hall are ordered to patrol toward the same goal. Most will be wiped out by the explosions that follow.
   - After the Mammoth drives into the Flame Towers and explodes, the scientist truck is quietly destroyed. (If the scientist happens to be inside the truck at this point, they will be ejected.) If the truck is used to blow up the towers, the Mammoth and its factory are also blown up.
 - The Scientist rescue:
-  - When the nearby General is shot, the firing squad is given hunt orders. If Allied soldiers are close enough, the squad may ignore the scientist.
+  - When the nearby General is shot, the firing squad is given Hunt orders. If Allied soldiers are close enough, the squad may ignore the scientist.
   - The truck will face its back to the Scientist as it loads, like an APC. It's goofy.
   - The truck is not given the "Suicide" flag to retain orders if engaged by enemies, unlike the Spy's Mammoth. Soviet attacks can cause the truck to abort its orders, scatter from damage, and go idle.
 - Sound effects:
@@ -259,6 +279,6 @@ Noted on A:
 
 ## Production Disruption
 - The Demo Truck is noticeably weaker in '96, but the second Flame Tower can sometimes be damaged enough to finish with Rocket Soldiers.
-- All of USSR is triggered to hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
-- Destroying the USSR's Forward Command will destroy the above hunt trigger, begin a fire sale, and drop more Allied paratroopers north of the bridge.
+- All of USSR is triggered to Hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
+- Destroying the USSR's Forward Command will destroy the above Hunt trigger, begin a fire sale, and drop more Allied paratroopers north of the bridge.
 - Destroying the SAM Sites will trigger an Allied bombing run.
