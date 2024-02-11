@@ -2,7 +2,7 @@ Notes made during an RA '96 replay of differences between the campaign and what'
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
-A timespan note: the word "moment" is used to talk about triggers and timers. At Red Alert's usual 5/7 speed, which seems the basis for OpenRA's own speed, each moment is 3 real-world seconds long (by my reckoning). While the original guides and editors note the span as 6s, that appears to be measured at the painfully slow 3/7 speed.
+A timing note: the word "moment" is used to talk about triggers and timers. At Red Alert's usual 5/7 speed, which seems the basis for OpenRA's own speed, each moment is 3 real-world seconds long (by my reckoning). While the original guides and editors note the span as 6s, that appears to be measured at the painfully slow 3/7 speed.
 
 # General
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
@@ -29,7 +29,7 @@ A timespan note: the word "moment" is used to talk about triggers and timers. At
 
 ## 02 (Five to One)
 - The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission seems to do a similar thing for the same reason.
-- BadGuy, owner of the convoy path guards, will hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will hunt.
+- The owner of the convoy path guards, BadGuy, will hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will hunt.
 - Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
 - Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. This gets goofy if he's on the other side of the map because of the fire sale.
 
@@ -191,7 +191,7 @@ Noted on A:
 - Tanya is required for Stavros to have a chance, but her death itself does not trigger defeat. This is consistent with some other expansion missions like Sarin Gas 2: Down Under or Time Flies. In Negotiations, she is permitted to die once reinforcements arrive. On the other hand, defeat is triggered by her death at any time in Caught in the Act. It depends on the author, I guess. _\*shrug\*_
 - The two Mammoth Tanks waiting near the beach (Waypoint 43) have Sticky orders. The ORA ones can be provoked into hunting by the USSR nuke dropped nearby.
 - The island is not as fancy.
-- The power plant by the southern Tesla Coil is triggered to self-destruct when the nearby barrels explode. BadGuy, owner of the plant and coil, starts a fire sale once they have low power.
+- The power plant by the southern Tesla Coil is triggered to self-destruct when the nearby barrels explode. The owner of the plant and coil, BadGuy, starts a fire sale once they have low power.
 - England starts a fire sale once their Allied Barracks is lost.
 
 ## Sarin Gas 2: Down Under
