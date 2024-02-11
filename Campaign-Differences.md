@@ -50,6 +50,7 @@ Noted on B:
   - A: "Tanya rescued" once the helicopter evacuates her. There is no line for freeing her, which starts the rampage inside the prison.
   - B: "Tanya freed" after the prison is infiltrated. There is no speech for her evacuation.
   - C: "Tanya freed" after the prison is infiltrated and "Tanya rescued" for the evacuation.
+- There are some death sounds mixed in with Tanya's shooting rampage.
 
 Noted on A:
 - USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
