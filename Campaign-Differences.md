@@ -46,6 +46,10 @@ Noted on B:
   - This countdown will keep going until Tanya leaves the map, oddly enough.
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but the A & C bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR makes some use of a Minelayer on A & C.
+- The speeches for Tanya's freedom and evacuation are oddly different in each map.
+  - A: "Tanya rescued" once the helicopter evacuates her. There is no line for freeing her, which starts the rampage inside the prison.
+  - B: "Tanya freed" after the prison is infiltrated. There is no speech for her evacuation.
+  - C: "Tanya freed" after the prison is infiltrated and "Tanya rescued" for the evacuation.
 
 Noted on A:
 - USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
