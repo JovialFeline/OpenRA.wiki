@@ -184,7 +184,7 @@ Noted on A:
 - The intro's timing is less forgiving.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6f2ef02c-021e-4d84-aa7f-6dacdde8267f
-  - The Rocket Soldiers use the first barrel cluster as a trap, then move back to repeat this with the second cluster.
+  - The Rocket Soldiers try to use the first barrel cluster as a trap, then move back to repeat this with the second cluster.
 
 - Both hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Mobbing Tanya with dogs is trickier, but doable.
