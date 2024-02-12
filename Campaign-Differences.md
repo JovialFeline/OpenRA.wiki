@@ -19,7 +19,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 
 ## Scripted Stuff
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
-- Teams will (always?) wait for all currently alive members to arrive at a waypoint before moving on to their next order.
+- Teams will (always?) wait for all currently alive members to arrive at their current goal before moving on to the next order. This is more obvious with mixed infantry/vehicle teams.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
   - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
@@ -39,11 +39,12 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 # Allies
 
 ## 02 (Five to One)
-- The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission in ORA seems to do a similar thing for the same reason.
+
 - The owner of the convoy path guards, BadGuy, will Hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will Hunt.
 - Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
-- Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. This gets goofy if he's on the other side of the map because of the fire sale.
+- Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. (This gets goofy if he's on the other side of the map because of the fire sale.)
 - No flak units, of course.
+- The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission in ORA seems to do a similar thing for the same reason.
 
 ## 03 (Dead End)
 - Doesn't have those neat alarm triggers.
@@ -60,6 +61,10 @@ Noted on B:
 - The "sabotage" capture can mean picking two buildings to capture, or capturing and selling one for infantry to weaken structures first.
 - The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to barrels through waypoints, instead of using the road for speed.
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
+
+## 04 (Ten to One)
+- USSR starts a fire sale once they lose their producers, Refinery, and Construction Yard.
+- Doesn't have the neat convoy or that objective.
 
 ## 05 (Tanya's Tale)
 - The Spy's mission is timed. I don't mind its absence in ORA, for what it's worth.
