@@ -174,19 +174,20 @@ Noted on A:
 - Speech for the Radar Dome capture ("First objective met") and clearing of Allies ("Second objective met").
 
 ## 07 (Core of the Matter)
-- The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
-- The Flame Towers near Tanya spring up once all the coolant stations are used.
+- https://github.com/JovialFeline/OpenRA/assets/4985264/6d143800-c055-4bcb-b5b0-93f2e780fda5
+  - The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes).
+
+- The security room's console does nothing.
+  - The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
+  - The Flame Towers near Tanya spring up once all the coolant stations are used.
 - If the starting USSR soldiers all die **at any point**, the mission fails.
 - The intro's timing is less forgiving.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6f2ef02c-021e-4d84-aa7f-6dacdde8267f
-  - The Rocket Soldiers can move behind the second barrel cluster once their first trap blows up.
+  - The Rocket Soldiers use the first barrel cluster as a trap, then move back to repeat this with the second cluster.
 
 - Both hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Mobbing Tanya with dogs is trickier, but doable.
-
-- https://github.com/JovialFeline/OpenRA/assets/4985264/6d143800-c055-4bcb-b5b0-93f2e780fda5
-  - The lab structures tucked in the north pockets will each explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes).
 
 ## 08 (Elba Island)
 Noted on B:
