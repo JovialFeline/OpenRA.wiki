@@ -6,10 +6,10 @@ The "Destroyed by anybody" event does not strictly mean an object has been kille
 ### Factories
 Units ordered to attack "Factories" seek structures that produce units (except Kennels), along with any Construction Yards. It's worth noting that the "No factories exist" [event in Red Alert](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEVENT.CPP#L337) does not check for structures other than (Allied/Soviet) Barracks, Airfields, War Factories, or Construction Yards.
 
-Another quirk can come up when a bot is given control of duplicate unit producers. If, for example, an autocreate team calls for 2 Heavy Tanks, each War Factory owned by the bot will produce its own pair of tanks for the team. If the team had orders, only the first pair would be recruited for that team.
+Another quirk can come up when a bot is given control of duplicate unit producers. If, for example, an autocreate team calls for 2 Heavy Tanks, each War Factory owned by the bot could produce its own pair of tanks for the team. If the team had orders, only the first pair would be recruited for that team.
 
 ### Harvest
-On rare occasions, a non-harvester is given a Harvest order. This might be a goof but either way, the unit/team will stand still even if attacked. They do not appear to be strictly idle; no idle animations are played and they can not be recruited for teams. Multiple civilians start with this in `soviet-01`.
+On rare occasions, a non-harvester is given a Harvest order. This might be a goof but either way, the unit/team will stand still even if attacked. They do not appear to be strictly idle; no idle animations are played and they can not be recruited for teams. Multiple civilians start with this in Lesson in Blood.
 
 ### Spy at Location
 This order [is sometimes used to teleport](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEAM.CPP#L2789) a Chrono Tank to a waypoint, as in Negotiations or Time Flies.
