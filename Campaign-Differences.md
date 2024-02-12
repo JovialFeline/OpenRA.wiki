@@ -63,7 +63,7 @@ Noted on B:
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
 
 ## 04 (Ten to One)
-- USSR starts a fire sale once they lose their producers, Refinery, and Construction Yard.
+- USSR starts a fire sale once they lose their Barracks, War Factory, Refinery, and Construction Yard.
 - Doesn't have the neat convoy or that objective.
 
 ## 05 (Tanya's Tale)
@@ -142,11 +142,16 @@ Noted on B:
   - Civilians fleeing houses are also ordered to Hunt infantry.
 - A paradrop is done if USSR loses five units. If the total becomes ten, _another_ paradrop is done.
 
-## 02 (The Thin Red Line)
+## 02 (The Thin Red Line/Guard Duty)
+- The Allies lack any autocreate teams.
+
 Noted on A:
 - The bridge guy doesn't commit to crossing on his own, but I may prefer the ORA version.
-- The Allies have a fire sale once all structures are lost.
+- The Allies have a fire sale once all their non-defense structures are lost.
 - Trivia but there are unused LST teams that unload at the beaches near the Soviet base. They could be fun to enable for a Hard addition alongside other things.
+
+Noted on B:
+- The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEVENT.CPP#L337) no Construction Yard, War Factory, Airfield, or either Barracks.
 
 ## 03 (Covert Cleanup)
 - Dogs aren't nearly as quick and likely to kill the spy early. In ORA, the dogs are able to reach him as he runs from the first church.
@@ -162,7 +167,7 @@ Noted on A:
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
 - Greece's base starts a fire sale once the Turrets and Refinery are lost.
-- Greece will reinforce an APC from the northern road 100 moments after its unit producers are lost. This APC is full of Engineers with orders to capture buildings near their unload point.
+- Greece will reinforce an APC from the northern road 100 moments after its Barracks and Construction Yard are lost (trigger `7+`). This APC is full of Engineers with orders to capture buildings near their unload point.
   - If Greece's Construction Yard was captured, the APC will move toward it and unload there.
   - If Greece still has their Construction Yard, the APC will move toward the player's start to unload.
 - The second USSR MCV comes from the starting road.
@@ -210,7 +215,7 @@ Noted on B:
 ## 11 (Sunk Costs)
 Noted on A:
 - Greece has a Chinook full of Rocket Soldiers unload near an ore patch. It's reinforced at 405 moments.
-- Another Chinook unloads Engineers that seek unit producers. It's reinforced at 660 moments.
+- Another Chinook unloads Engineers that seek unit producers or Construction Yards. It's reinforced at 660 moments.
 - Two Minelayers can appear to mine the eastmost ore patch.
 - Two money crates on the small NW island. Easily grabbed by paratroopers once they're sighted (if the plane chooses a good path anyway).
 - Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
