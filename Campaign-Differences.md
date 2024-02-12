@@ -14,8 +14,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - As in Tiberian Dawn, heavy vehicles will often attempt to crush infantry [if conditions allow for it](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/UNIT.CPP#L1186).
   - This includes Ore Trucks, which are sometimes triggered to Hunt (by fire sales in particular).
 - Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will usually avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
-  - An extreme example of this is an LST that refuses to unload onto a mined beach.
-![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
+  - An extreme example of this is an LST that refuses to unload onto a mined beach. ![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
 
 ## Scripted Stuff
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
@@ -166,12 +165,12 @@ Noted on A:
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
-- Greece's base starts a fire sale once the Turrets and Refinery are lost.
-- Greece will reinforce an APC from the northern road 100 moments after its Barracks and Construction Yard are lost (trigger `7+`). This APC is full of Engineers with orders to capture buildings near their unload point.
+- The owner of the northern base, Greece, starts a fire sale once the Turrets and Refinery are lost.
+- Greece will reinforce an APC from the northern road 100 moments after its Barracks and Construction Yard are lost. This APC is full of Engineers with orders to capture buildings near their unload point.
   - If Greece's Construction Yard was captured, the APC will move toward it and unload there.
   - If Greece still has their Construction Yard, the APC will move toward the player's start to unload.
 - The second USSR MCV comes from the starting road.
-  - A Thief pair also tried their thing while I was still waiting on the MCV's LST. Heh.
+  - A Thief pair from GoodGuy also tried their thing while I was still waiting on the MCV's LST.
 - Speech for the Radar Dome capture ("First objective met") and clearing of Allies ("Second objective met").
 
 ## 07 (Core of the Matter)
