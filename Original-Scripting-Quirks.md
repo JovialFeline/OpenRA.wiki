@@ -1,4 +1,4 @@
-A small batch of notes on unintuitive behavior with original TD/RA triggers and such. Nyerguds has a neat guide specifically for [TD trigger weirdness.](https://steamcommunity.com/sharedfiles/filedetails/?id=2824756756).
+A small batch of notes on unintuitive behavior with original TD/RA triggers and such. Nyerguds has a neat guide specifically for [TD trigger weirdness](https://steamcommunity.com/sharedfiles/filedetails/?id=2824756756).
 
 ### Destroyed
 The "Destroyed by anybody" event does not strictly mean an object has been killed. A captured or sold object also counts as "destroyed". In Red Alert, the "Entered by" event is used to check structure captures, and new events cover infiltration or thieving. In Tiberian Dawn, there is a separate trigger for victory/defeat if an object is captured/destroyed.
