@@ -229,6 +229,12 @@ Noted on A:
 - The power plant by the southern Tesla Coil is triggered to self-destruct when the nearby barrels explode. The owner of the plant and coil, BadGuy, starts a fire sale once they have low power.
 - England starts a fire sale once their Allied Barracks is lost.
 
+## Fall of Greece 2: Evacuation
+- Each town can be attacked after a certain time is reached, rather than reinforced as a response to the Allies moving nearby. The order is NW -> NE -> SW -> Center, and each attack is done by a Heavy Tank with a handful of Flamethrowers. The NW village's attack is skipped if the Allies have already reached that town.
+- The Soviets can send LST teams to the evacuation island, though this is deep into the mission at 900/1400 moments (45/70 minutes). Rifle Infantry are paradropped on the island once civilians from the NW and NE towns have unloaded there.
+- The AA Gun specifically is disabled for some reason (along with APCs).
+- Tesla Tanks are absent.
+
 ## Sarin Gas 2: Down Under
 - The Flame Towers' tighter range (v. ORA) means wall hugging is less necessary near the start.
 - Three infantry from the first intersection would normally rush the start area. ORA simply has two pre-placed units at the start.
