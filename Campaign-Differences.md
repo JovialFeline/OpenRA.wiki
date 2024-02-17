@@ -274,7 +274,7 @@ Noted on A:
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
 - Victory can be achieved by destroying all of Greece.
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
-- Each Supply Truck holds a heal crate, while the Hospital stores a cash crate for a score bonus. (This mission has a flag that swaps the wood/steel crates, which are normally cash/heal.)
+- Each Supply Truck holds a heal crate, while the Hospital stores a cash crate for a score bonus. (This mission swaps the wood/steel crates, which are normally cash/heal.)
 
 # Aftermath (Allies)
 
