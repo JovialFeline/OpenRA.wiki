@@ -13,11 +13,11 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
   - Demolish can trigger a response.
 - As in Tiberian Dawn, heavy vehicles will often attempt to crush infantry [if conditions allow for it](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/UNIT.CPP#L1186).
   - This includes Ore Trucks, which are sometimes triggered to Hunt (by fire sales in particular).
-- Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will usually avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
+- Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will often avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
   - An extreme example of this is an LST that refuses to unload onto a mined beach. ![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
 
 ## Scripted Stuff
-- [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA.
+- [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA, where a bot will sell all buildings they own, and remaining units are ordered to Hunt.
 - Teams will (always?) wait for all currently alive members to arrive at their current goal before moving on to the next order. This is more obvious with mixed infantry/vehicle teams.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
@@ -274,6 +274,7 @@ Noted on A:
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
 - Victory can be achieved by destroying all of Greece.
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
+- Each Supply Truck holds a heal crate, while the Hospital stores a cash crate for a score bonus. (This mission has a flag that swaps the wood/steel crates, which are normally cash/heal.)
 
 # Aftermath (Allies)
 
