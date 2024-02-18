@@ -222,7 +222,7 @@ Noted on A:
 - Two money crates on the small NW island. Easily grabbed by paratroopers once they're sighted (if the plane chooses a good path anyway).
 - Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
 
-# Counterstrike - Allies
+# Counterstrike Allies
 
 ## Fall of Greece 1: Personal War
 - Tanya is required for Stavros to have a chance, but her death itself does not trigger defeat. This is consistent with some other expansion missions like Sarin Gas 2: Down Under or Time Flies. In Negotiations, she is permitted to die once reinforcements arrive. On the other hand, defeat is triggered by her death at any time in Caught in the Act. It depends on the author, I guess. _\*shrug\*_
@@ -268,7 +268,7 @@ Noted on A:
   - Angry computer bleep (BLEEP5) when self-destruct consoles are used.
   - Scientist's "Okay" when rescued.
 
-# Counterstrike - Soviets
+# Counterstrike Soviets
 
 ## Soviet Soldier Volkov & Chitzkoi
 - The attackers from Greece insist on running past the Soviets' armor to focus on structures. My vehicles mostly took friendly fire damage.
@@ -281,7 +281,7 @@ Noted on A:
 - The Alloy Facility is fragile, with the same health and armor as a Camo Pillbox.
 - The Barracks only produces Rifle Infantry, one at a time whenever the last dies.
 
-# Aftermath - Allies
+# Aftermath Allies
 
 ## In the Nick of Time
 - Civilians galore. They do little but provide incidental vision.
