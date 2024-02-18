@@ -271,12 +271,15 @@ Noted on A:
 # Counterstrike (Soviets)
 
 ## Soviet Soldier Volkov & Chitzkoi
-- The attackers from Greece insist on running past the Soviets' armor to focus on structures. None of my vehicles took damage while handling Volkov.
+- The attackers from Greece insist on running past the Soviets' armor to focus on structures. My vehicles mostly took friendly fire damage.
 - Paradropped soldiers can be harmed while airborne in RA '96, and the barrels in the northwest corner illustrate this.
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
 - Victory can be achieved by destroying all of Greece.
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
 - Each Supply Truck holds a heal crate, while the Hospital stores a cash crate for a score bonus. (This mission swaps the wood/steel crates, which are normally cash/heal.)
+- Volkov drops second from the plane, putting him in front.
+- The Alloy Facility is fragile, with the same health and armor as a Camo Pillbox.
+- The Barracks only produces Rifle Infantry, one at a time whenever the last dies.
 
 # Aftermath (Allies)
 
