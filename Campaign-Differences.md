@@ -124,7 +124,7 @@ Noted on B:
 - Turkey's dogs may require force-fire to kill; they're mutually allied with Greece. On A, they are friendly to Greece but Greece treats them as hostile.
 
 ## 10a (Suspicion)
-- An enemy Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). The ORA truck seems to have its own ID but no such patrol. This seems intentional because the starting position is way different.
+- An enemy Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). The ORA truck is set up with an ID but no patrol. This seems intentional because the starting position is way different.
 - A V2 duo is ordered to attack the tree at Waypoint 26. Maybe as a hint toward the tree path in the corner?
 - The command center isn't repaired when damaged (but the anti-personnel mines also do less damage to the structures).
 
