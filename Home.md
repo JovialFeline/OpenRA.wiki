@@ -1,1 +1,1 @@
-Welcome to the OpenRA wiki!
+Welcome to this exercise in procrastination. Please enjoy your stay.
