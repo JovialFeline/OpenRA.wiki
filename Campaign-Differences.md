@@ -117,10 +117,11 @@ Noted on B:
 - The `MISS` on the island can't be repaired/captured, though there is a trigger to send Longbow teams (from England) at the Soviets if it's done. I'm told this was enabled in the remaster.
 
 ## 09 (Extract Kosygin)
-Noted on B:
 - Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This felt relaxed.
-- Turkey's dogs may require force-fire to kill, because reasons.
-- USSR does not treat Kosygin as an enemy, but Turkey's dogs certainly do.
+- USSR does not treat Kosygin's owner (BadGuy) as an enemy, while Turkey's dogs certainly do.
+
+Noted on B:
+- Turkey's dogs may require force-fire to kill; they're mutually allied with Greece. On A, they are friendly to Greece but Greece treats them as hostile.
 
 ## 10a (Suspicion)
 - An enemy Supply Truck has a patrol path that takes it near the edge of the Allied base (Waypoint 16). The ORA truck seems to have its own ID but no such patrol. This seems intentional because the starting position is way different.
