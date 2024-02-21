@@ -184,6 +184,7 @@ Noted on A:
 - The security room's console does nothing.
   - The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
   - The Flame Towers near Tanya spring up once all the coolant stations are used.
+- The final console can be used by non-Engineers for some reason, including dogs.
 - If the starting USSR soldiers all die **at any point**, the mission fails.
 - The intro's timing is less forgiving.
 
