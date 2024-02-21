@@ -134,8 +134,8 @@ Noted on B:
 - Engineers are team GoodGuy and can't trigger Tanya (or anything other than consoles), which ended a run that was already unfortunate.
 - Dogs' guard range can make a Spy feel useless for scouting unless friendly rifles are nearby.
 - Enemy infantry can block a Spy from entering their cell.
-- Whatever system they have to queue speeches (and delay the mission's end) is extra obvious here at the end. Works great.
-  - "Control center deactivated. Objective met. Mission accomplished."
+- https://github.com/JovialFeline/OpenRA/assets/4985264/62361b11-d4eb-4ff1-b6d2-9acb6e65c868
+  - Whatever system they have to queue speech is extra obvious here at the end.
 
 # Soviets
 
