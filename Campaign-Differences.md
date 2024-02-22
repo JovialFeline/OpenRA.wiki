@@ -34,7 +34,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - https://github.com/JovialFeline/OpenRA/assets/4985264/1569a89d-f9cb-445d-a4b8-75c83a4fb7db
   - On the other hand, dogs with Area Guard orders have a wide guard range covering ~9 cells. (The rules have it set to 7 but the calculations may be different than in ORA.)
 
-- SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but the SAM Sites in Negotiations and Allies 11 seem placed with unpowered operation in mind.
+- SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but some may be placed with unpowered operation in mind.
 - The Medic can heal through concrete walls. Doesn't come up much because their range is rough anyway. The ORA one has their "bullets" blocked.
 
 # Allies
@@ -275,7 +275,7 @@ Noted on A:
 
 ## Soviet Soldier Volkov & Chitzkoi
 - The attackers from Greece insist on running past the Soviets' armor to focus on structures. My vehicles mostly took friendly fire damage.
-- Paradropped soldiers can be harmed while airborne in RA '96, and the barrels in the northwest corner illustrate this.
+- Paradropped soldiers can be harmed while airborne in RA '96, and barrels in the northwest corner showcase this.
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
 - Victory can be achieved by destroying all of Greece.
 - The built Cruiser is given the "Suicide" flag, so it won't stop its orders to engage enemies. Can be thought of as Move v. Attack-Move in this case.
@@ -290,7 +290,7 @@ Noted on A:
 - Civilians galore. They do little but provide incidental vision.
 - The scientists reinforce from their hiding place when the structure is attacked or infiltrated, rather than approached.
 - The northern Chinook is triggered by destroying some barrels rather than hitting a footprint.
-- USSR uses Allied anti-vehicle mines. These don't get tripped by infantry.
+- USSR uses Allied anti-vehicle mines. These don't get tripped by moving infantry.
 
 ## Monster Tank Madness
 - The V2 by the Sub Pen doesn't do much.
@@ -307,3 +307,19 @@ Noted on A:
 - All of USSR is triggered to Hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
 - Destroying the USSR's Forward Command will destroy the above Hunt trigger, begin a fire sale, and drop more Allied paratroopers north of the bridge.
 - Destroying the SAM Sites will trigger an Allied bombing run.
+
+# Aftermath Soviets
+## Shock Therapy
+- When the Soviets first lose five units, the opening drop of ten Shock Troopers is repeated.
+  - In ORA, this is swapped for a five-trooper drop that happens when both northern Pillboxes are killed, and again when both lone cabins are killed.
+- The Shock Trooper reinforcements at the southwest village or destroyed Radar Dome are reinforced by Chinooks, instead of a Badger like the others.
+- Civilian reinforcements for the northeast village are triggered by structure damage instead of proximity.
+- Panicky civilians keep retreating once calm. This could be mimicked with OnIdle.
+- The southwest village lacks a bombing run of its own.
+- Wiping out all civilians (that have reinforced so far) is required.
+  - In ORA, the civilians don't have the `MustBeDestroyed` trait checked by `HasRequiredUnits()`.
+  - In both, village structures don't need to be destroyed.
+  - The northeast village _can_ be entirely ignored in both, but it's painful to fight Pillboxes and Artillery units with only infantry.
+- Destroyers are reinforced near the southern base, 50 moments after the Missile Submarines arrive.
+  - These are owned by Multi2 and their destruction is not necessary. They happen to be hostile to all other teams.
+- Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me.
