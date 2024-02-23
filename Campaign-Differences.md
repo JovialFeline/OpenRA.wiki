@@ -312,7 +312,7 @@ Noted on A:
 ## Shock Therapy
 - When the Soviets first lose five units, the opening drop of ten Shock Troopers is repeated.
   - In ORA, this is swapped for a five-trooper drop that happens when both northern Pillboxes are killed, and again when both lone cabins are killed.
-- The Shock Trooper reinforcements at the southwest village or destroyed Radar Dome are reinforced by Chinooks, instead of a Badger like the others.
+- Other Shock Trooper reinforcements by air are (slowly) done by Chinooks, instead of Badgers like the starting force.
 - Civilian reinforcements for the northeast village are triggered by structure damage instead of proximity.
 - Panicky civilians keep retreating once calm. This could be mimicked with OnIdle.
 - The southwest village lacks a bombing run of its own.
