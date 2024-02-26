@@ -20,7 +20,7 @@ The original missions are designed with some assumptions that are no longer true
 - Certain rocky-looking tiles are no longer passable in OpenRA. Aside from Eviction Notice, this isn't very noticeable in TD. RA has new rubble tiles which were rough terrain but now block movement. They are sometimes used liberally.
   - The PR for Negotiations clears some rubble so a path can be used again. A second path is _almost_ closed off with rubble and left as-is.
   - Sarin Gas 1: Crackdown has a path into the village that is narrowed but still passable. One of the Soviet trucks originally moves through a rubble field on the northwestern road.
-  - Ants 1: Discovery's rubble near the southeast wall helps protect the base.
+  - Ants 1: Discovery's rubble near the southeast wall helps close off the base.
   - Missions on the to-do list:
     - Ants 2: Rescue has a rubble-covered path into the player's base, though it's not used often.
     - Brothers in Arms seems to use rubble for restricting where the player can set up or expand their base. One path near the start is covered, and two paths into a large ore field are also covered.
