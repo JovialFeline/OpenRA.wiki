@@ -20,7 +20,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA, where a bot will sell all buildings they own, and remaining units are ordered to Hunt.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9a50a4f4-b1db-4199-be7c-c35fcf85db24
-  - Teams will (always?) wait for all currently alive members to arrive at their current goal before moving on to the next order. This is more obvious with mixed infantry/vehicle teams.
+  - Teams will (always?) wait for all living members to arrive at their current goal before moving on to the next order. This is more obvious with mixed infantry/vehicle teams.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
   - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
