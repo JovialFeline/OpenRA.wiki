@@ -19,7 +19,7 @@ The original missions are designed with some assumptions that are no longer true
 - Like some TD missions, Caught in the Act seems designed around Chinooks not revealing or moving into shroud, though there is also a navy here.
 - Certain rocky-looking tiles are no longer passable in OpenRA. Aside from Eviction Notice, this isn't very noticeable in TD. RA has new rubble tiles which were rough terrain but now block movement. They are sometimes used liberally.
   - The PR for Negotiations clears some rubble so a path can be used again. A second path is _almost_ closed off with rubble and left as-is.
-  - Sarin Gas 1: Crackdown has a path into the village that is narrowed but still passable. One of the Soviet trucks originally moves through a rubble field on the northwestern road.
+  - Sarin Gas 1: Crackdown has a path into the village that is narrowed but still passable (though only at one cell). One of the Soviet trucks originally moves through a rubble field on the northwestern road.
   - Ants 1: Discovery's rubble helps close off the base along the southeast wall.
   - Missions on the to-do list:
     - Ants 2: Rescue has a rubble-covered path into the player's base, though it's not used often.
