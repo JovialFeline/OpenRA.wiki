@@ -1,4 +1,4 @@
-The original missions are designed with some assumptions that are no longer true in OpenRA and may need to be worked around in some way. If so, what might be the best solution?
+The original missions are designed with some assumptions that are no longer true in OpenRA and may need to be worked around in some way. If so, how?
 
 ## Tiberian Dawn
 - Engineers could capture landed Chinooks. Should that be retained or swapped for something else, like capturing husks or freeing pilots?
