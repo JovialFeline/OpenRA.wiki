@@ -1,0 +1,23 @@
+The original missions are designed with some assumptions that are no longer true in OpenRA and may need to be worked around in some way. If so, what might be the best solution?
+
+## Tiberian Dawn
+- Engineers could capture landed Chinooks. Should that be retained or swapped for something else, like capturing husks or freeing pilots?
+  - Shows up in Cradle of My Temple (A & B), Deceit, and Hostile Takeover.
+- Structures could always be built next to other owned structures, including captured ones in the middle of nowhere.
+  - Cradle of My Temple (A) assumes you'll build from a captured structure across the river. Blindsided is similar, where being unable to build north of the river would force the player to rely on only infantry and their first ore field. Perhaps just place a Construction Yard nearby?
+- Original helicopters can not be ordered to move to a shrouded location, and they can not reveal shroud while airborne. This is sometimes used to restrict movement (on Chinooks in particular), with flares used to uncover new areas to fly.
+  - Shows up in Cradle of My Temple (A), Deceit, Hostile Takeover, and others.
+  - The ORA convention (going by `gdi-07` and `nod-08`) is to just roll with unrestricted movement. Blindsided or Deceit may have to be adjusted for this.
+
+## Red Alert
+- Don't Drink The Water was not made for redeployable MCVs in mind, and an early deploy even triggers defeat. The mission may need to handle some newly possible tactics, like an early naval backdoor or using planes to destroy Turrets west of the base before shifting.
+- Like some TD missions, Caught in the Act seems designed around Chinooks not revealing or moving into shroud, though there is also a navy here.
+- Certain rocky-looking tiles are no longer passable in OpenRA. Aside from Eviction Notice, this isn't very noticeable in TD. RA has new rubble tiles which were rough terrain but now block movement. They are sometimes used liberally.
+  - The PR for Negotiations clears some rubble so a path can be used again. A second path is _almost_ closed off with rubble and left as-is.
+  - Sarin Gas 1: Crackdown has a path into the village that is narrowed but still passable. One of the Soviet trucks originally moves through a rubble field on the northwestern road.
+  - Ants 1: Discovery's rubble near the southeast wall helps protect the base.
+  - Of missions on the to-do list:
+    - Ants 2: Rescue has a rubble-covered path into the player's base, though it's not used often.
+    - Brothers in Arms seems to use rubble for restricting where the player can set up or expand their base. One path near the start is covered, and two paths into a large ore field are also covered.
+    - PAWN has rubble covering the main Soviet base entrance and one of the attack paths.
+    - Testing Grounds spawns Chrono Tanks inside patches of rubble, by what is usually the player's base. I'm guessing this was done so these areas could be passable but guaranteed free of structures that could block those waypoints.
