@@ -97,12 +97,12 @@ Noted on C:
 - 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
-- The first Soviet base is owned by BadGuy. Since they also own the dog patrols by the Soviet Tech Centers, the Radar Dome's infiltration makes those patrols share vision. Handy.
+- Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. (This does not originally continue if the structure is captured or removed afterward.)
 - Greece starts with 8500 in cash, not 5000.
 - "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
 
 Noted on A:
-- A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. Units with just Hunt orders often stop hitting structures to defend themselves.
+- A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. If they were given simple Hunt orders, they would usually retaliate when attacked.
 
 Noted on B:
 - Most tanks in '96 would roll through mass infantry with glee, but the Soviet tank by the starting area has Sticky orders.
