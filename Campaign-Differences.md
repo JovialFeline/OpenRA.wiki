@@ -97,7 +97,7 @@ Noted on C:
 - 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
-- Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. (This does not originally continue if the structure is captured or removed afterward.)
+- Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. ([This does not continue](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/BUILDING.CPP#L5287) if the structure is captured or removed afterward.)
 - Greece starts with 8500 in cash, not 5000.
 - "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
 - USSR can begin a fire sale if their Refinery, War Factory, and Construction Yard are wiped out. To prevent this sale from "destroying" the centers and failing the mission, this is skipped if the spy objective is unfinished.
