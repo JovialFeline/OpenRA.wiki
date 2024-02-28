@@ -312,7 +312,7 @@ Noted on A:
 
 # Aftermath Soviets
 ## Shock Therapy
-- When the Soviets first lose five units, the opening drop of ten Shock Troopers is repeated.
+- When the Soviets first lose five units, another five Shock Troopers are dropped.
   - In ORA, this is swapped for a five-trooper drop that happens when both northern Pillboxes are killed, and again when both lone cabins are killed.
 - Other Shock Trooper reinforcements by air are (slowly) done by Chinooks, instead of Badgers like the starting force.
 - Civilian reinforcements for the northeast village are triggered by structure damage instead of proximity.
