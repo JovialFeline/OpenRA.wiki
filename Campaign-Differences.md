@@ -146,6 +146,8 @@ Noted on B:
 - The house just north of the flare spawns civilians when attacked, just as the "Hay House" does.
   - Civilians fleeing houses are also ordered to Hunt infantry.
 - A paradrop is done if USSR loses five units. If the total becomes ten, _another_ paradrop is done.
+- The fleeing Ranger attacks a bridge barrel to cause the first explosion.
+- An odd trick is used on some civilians circled around a barrel. They begin with Harvest orders so they won't wander or retaliate.
 
 ## 02 (The Thin Red Line/Guard Duty)
 - The Allies lack any autocreate teams.
@@ -156,7 +158,7 @@ Noted on A:
 - Trivia but there are unused LST teams that unload at the beaches near the Soviet base. They could be fun to enable for a Hard addition alongside other things.
 
 Noted on B:
-- The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEVENT.CPP#L337) no Construction Yard, War Factory, Airfield, or either Barracks.
+- The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEVENT.CPP#L337) no Construction Yard, War Factory, Airfield, or either Barracks type.
 
 ## 03 (Covert Cleanup)
 - Dogs aren't nearly as quick and likely to kill the spy early. In ORA, the dogs are able to reach him as he runs from the first church.
