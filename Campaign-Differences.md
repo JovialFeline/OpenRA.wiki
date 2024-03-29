@@ -307,11 +307,13 @@ Noted on A:
   - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
 
 ## Production Disruption
+- The mission timer's start is delayed until the Radar Dome is captured. At 200 moments, its length is about 2 minutes shorter.
+- Soviets LSTs reinforce immediately after the Radar Dome's capture, but their starting waypoint is several cells north.
 - The Demo Truck is noticeably weaker in '96, but the second Flame Tower can sometimes be damaged enough to finish with Rocket Soldiers.
 - All of USSR is triggered to Hunt once Greece moves within the USSR base walls, though the shifting can mess with this. ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
 - Destroying the USSR's Forward Command will destroy the above Hunt trigger, begin a fire sale, and drop more Allied paratroopers north of the bridge.
 - Destroying the SAM Sites will trigger an Allied bombing run.
-- The bridge begins intact and is destroyed by a Soviet soldier (with a reveal) once the southern Flame Towers are approached. Likely changed because ORA Demo Trucks have a much wider range to torch the soldier.
+- The bridge begins intact and is destroyed by a Soviet soldier (with a reveal) once the southern Flame Towers are approached. Likely changed because ORA Demo Trucks have a much wider range to torch the soldier. The bridge also can not be repaired.
 
 # Aftermath Soviets
 ## Shock Therapy
