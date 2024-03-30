@@ -15,7 +15,7 @@ The original missions are designed with some assumptions that are no longer true
   - The ORA convention (going by `gdi07` and `nod08a`/`nod08b`) is to just roll with unrestricted movement. Blindsided or Deceit may have to be adjusted for this.
 
 ## Red Alert
-- Don't Drink The Water was not made for redeployable MCVs in mind, and an early deploy even triggers defeat. The mission may need to handle some newly possible tactics, like an early naval backdoor or using planes to destroy Turrets west of the base before shifting.
+- More than most, Don't Drink The Water was not made for redeployable MCVs in mind. An early deploy even triggers defeat. The mission may need to handle some newly possible tactics, like an early naval backdoor or using planes to destroy Turrets west of the base before shifting.
 - Like some TD missions, Caught in the Act seems designed around Chinooks not revealing or moving into shroud, though there is also a navy here.
 - Certain rocky-looking tiles are no longer passable in OpenRA. Aside from Eviction Notice, this isn't very noticeable in TD. RA has new rubble tiles which were rough terrain but now block movement. They are sometimes used liberally.
   - The PR for Negotiations clears some rubble so a path can be used again. A second path is _almost_ closed off with rubble and left as-is.
