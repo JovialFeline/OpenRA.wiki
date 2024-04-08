@@ -13,3 +13,6 @@ On rare occasions, a non-harvester is given a Harvest order. This might be a goo
 
 ### Spy at Location
 This order [is sometimes used to teleport](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEAM.CPP#L2789) a Chrono Tank to a waypoint, as in Negotiations or Time Flies.
+
+### Submarine Reveals
+Not a trigger exactly, but an anti-frustration feature that can affect RA '96 missions. [While a player owns nothing but submarines](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/HOUSE.CPP#L1156-L1160), those submarines will be forced to the surface. If you have wondered why, for example, Turkey has a random out-of-bounds Destroyer in Siberian Conflict 2: Trapped, this is the reason!
