@@ -34,9 +34,10 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - https://github.com/JovialFeline/OpenRA/assets/4985264/1569a89d-f9cb-445d-a4b8-75c83a4fb7db
   - On the other hand, dogs with Area Guard orders have a wide guard range covering ~9 cells. (The rules have it set to 7 but the calculations may be different than in ORA.)
 
-- SAM Sites don't require power, whereas the AA Guns do. I doubt it will come up much, but some may be placed with unpowered operation in mind.
-- Medics can heal through concrete walls. It doesn't come up much because their range is rough anyway. The ORA one has their "bullets" blocked.
-- Bridges can not be repaired by Engineers.
+- SAM Sites don't require power, whereas the AA Guns do. It may not come up much, but some could be placed with unpowered operation in mind.
+- Medics can heal through concrete walls. It doesn't come up much because their range is short anyway. The ORA one with longer range has their "bullets" blocked.
+- Engineers can not repair bridges.
+- Mechanic repairs are _fast_ at roughly ~5x the "heal" strength.
 
 # Allies
 
