@@ -12,9 +12,9 @@ Another quirk can come up when a bot is given control of duplicate unit producer
 On rare occasions, a non-harvester is given a Harvest order. This may be a goof in some cases (like in Core of the Matter) but either way, the unit will stand still even if attacked. They do not appear to be strictly idle; they can not be recruited for teams and no idle animations are played. Multiple civilians start with this in Lesson in Blood, and it may just be to keep them from wandering.
 
 ### Paradrops
-Paratroopers can not be given orders. [Once dropped from the plane, any orders are scrapped in favor of hunting (for bots) or standing idle (for humans).](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474)
+Paratroopers can not be given orders. Once dropped from the plane, [any orders are scrapped](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474) in favor of hunting (for bots) or standing idle (for humans).
 
-Badger paradrop teams are often ordered to ("attack" a waypoint)[https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1508-L1520] with their "payload", though not always. Badgers with a starting waypoint but no orders instead come from their country's edge and use the waypoint as a destination.
+Badger paradrop teams are often ordered to ["attack" a waypoint](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1508-L1520) with their "payload", though not always. Badgers with a starting waypoint but no orders instead come from their country's edge and use the waypoint as a destination.
 
 ### Spy at Location
 This order [is sometimes used to teleport](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEAM.CPP#L2789) a Chrono Tank to a waypoint, as in Negotiations or Time Flies.
