@@ -9,10 +9,15 @@ Units ordered to attack "Factories" seek structures that produce units (except K
 Another quirk can come up when a bot is given control of duplicate unit producers. As an example, take a bot that owns 3 War Factories. When an autocreate team calls for 1 Heavy Tank from that bot, each factory will try to produce its own tank for the team at the same time. If the team has orders, only the first tank is recruited. Any extras can be used for future teams.
 
 ### Harvest
-On rare occasions, a non-harvester is given a Harvest order. This might be a goof but either way, the unit/team will stand still even if attacked. They do not appear to be strictly idle; no idle animations are played and they can not be recruited for teams. Multiple civilians start with this in Lesson in Blood.
+On rare occasions, a non-harvester is given a Harvest order. This may be a goof in some cases (like in Core of the Matter) but either way, the unit will stand still even if attacked. They do not appear to be strictly idle; they can not be recruited for teams and no idle animations are played. Multiple civilians start with this in Lesson in Blood, and it may just be to keep them from wandering.
+
+### Paradrops
+Paratroopers can not be given orders. [Once dropped from the plane, any orders are scrapped in favor of hunting (for bots) or standing idle (for humans).](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474)
+
+Badger paradrop teams are often ordered to ("attack" a waypoint)[https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1508-L1520] with their "payload", though not always. Badgers with a starting waypoint but no orders instead come from their country's edge and use the waypoint as a destination.
 
 ### Spy at Location
 This order [is sometimes used to teleport](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEAM.CPP#L2789) a Chrono Tank to a waypoint, as in Negotiations or Time Flies.
 
 ### Submarine Reveals
-Not a trigger exactly, but an anti-frustration feature that can affect RA '96 missions. [While a player owns nothing but submarines](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/HOUSE.CPP#L1156-L1160), those submarines will be forced to the surface. If you have wondered why, for example, Turkey has a random out-of-bounds Destroyer in Siberian Conflict 2: Trapped, this is the reason!
+Not a trigger exactly, but an anti-frustration feature that can affect RA '96 missions. [While a player owns nothing but submarines](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/HOUSE.CPP#L1156-L1160), those submarines will be forced to the surface. If you have wondered why, for example, Turkey has a random out-of-bounds Destroyer in Siberian Conflict 2: Trapped, this is the reason.
