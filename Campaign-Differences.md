@@ -51,6 +51,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - The (two) lab guards, Radar Dome guard, and Grenadiers by the barrels all have Sticky orders. The rifle guy just east of the lab has Area Guard orders.
 - As insurance, a barrel is triggered to explode when a particular Grenadier is killed.
 - Cruiser reinforcement is slightly different and done in pairs. The pairs spawn 4 and then 5 moments after Einstein is freed.
+- Other infantry can enter the helicopter. This has the potential to soft-lock the mission because a helicopter too full to load Einstein can't be ordered to unload.
 
 ## 02 (Five to One)
 
@@ -92,7 +93,7 @@ Noted on B:
 - There are some death sounds mixed in with Tanya's shooting rampage.
 
 Noted on A:
-- USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death and my annoyance. Weird.
+- USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death. The cause is unclear to me.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/172156a0-6316-41fe-8310-00535d36d3e5
   - A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first.
