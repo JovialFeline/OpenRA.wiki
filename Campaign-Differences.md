@@ -52,6 +52,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - As insurance, a barrel is triggered to explode when a particular Grenadier is killed.
 - Cruiser reinforcement is slightly different and done in pairs. The pairs spawn 4 and then 5 moments after Einstein is freed.
 - Other infantry can enter the helicopter. This has the potential to soft-lock the mission because a helicopter too full to load Einstein can't be ordered to unload.
+- There are no alarms, or speech notifications for Einstein's freedom and rescue.
 
 ## 02 (Five to One)
 
