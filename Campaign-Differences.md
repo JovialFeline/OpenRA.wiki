@@ -25,7 +25,12 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9109c2c2-a329-4a00-9c49-ffaf6eb0d669
   - Chrono Tanks that shift in as reinforcements really _do_ shift and begin with no charge.
 
-- Barrel explosions often trigger a self-destruct of nearby structures as insurance, and some of these are left out in ORA missions. Lesson in Blood (at the church), Sarin Gas 3: Controlled Burn (at the northern base), and Fall of Greece 1: Personal War (at two different power plants) are examples.
+- Barrel explosions often trigger a self-destruct of nearby structures, and some of these are left out in ORA missions. Lesson in Blood (at the church), Sarin Gas 3: Controlled Burn (at the northern base), and Fall of Greece 1: Personal War (at two different power plants) are examples.
+
+- It's common that maps include units with orders like Hunt or Sticky attached, rather than the default Guard.
+  - These units won't be recruited for teams, such as the ones used for patrols or attack waves. They can still be affected by Hunt orders given by fire sales or an All To Hunt trigger.
+  - Units set to Area Guard [can move some distance to intercept intruders](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/FOOT.CPP#L967) before they return to their starting point.
+  - Sticky units avoid movement even if damaged. A Defend stance should give similar behavior.
 
 ## Unit Differences
 
@@ -40,6 +45,12 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - Mechanic repairs are _fast_ at roughly ~5x the "heal" strength.
 
 # Allies
+
+## 01 (In the Thick of It)
+- Some (overkill) reinforcements for Greece: two Rangers show up once the base is approached.
+- The (two) lab guards, Radar Dome guard, and Grenadiers by the barrels all have Sticky orders. The rifle guy just east of the lab has Area Guard orders.
+- As insurance, a barrel is triggered to explode when a particular Grenadier is killed.
+- Cruiser reinforcement is slightly different and done in pairs. The pairs spawn 4 and then 5 moments after Einstein is freed.
 
 ## 02 (Five to One)
 
