@@ -72,11 +72,13 @@ Noted on A:
 - No Grenadiers unload from the LST.
 
 Noted on B:
+- There's an unmarked timer (`2lng`) that could fail the mission. Original Tanya can't demolish tanks and at 350 moments, three Heavy Tanks are spawned near the last bridge to Hunt.
 - Heal crate under the Forward Command.
 - Different paratrooper setups (like `E1`, `E2`, `E2`), though this difference is small potatoes to Tanya.
 - The "sabotage" capture can mean picking two buildings to capture, or capturing and selling one for infantry to weaken structures first.
 - The truck moves when damaged, rather than when Tanya's near. The truck moves conspicuously close to barrels through waypoints, instead of using the road for speed.
 ![DeadEnd_B_Truck](https://github.com/JovialFeline/OpenRA/assets/4985264/a8e01bc0-b739-43f9-a479-25846e5d819d)
+- The firing squad is given Harvest orders at the start to freeze them in place. Once their leader is killed, they will abandon those orders to Hunt.
 
 ## 04 (Ten to One)
 - USSR starts a fire sale once they lose their Barracks, War Factory, Refinery, and Construction Yard.
