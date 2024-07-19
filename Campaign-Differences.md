@@ -323,7 +323,7 @@ Noted on A:
   - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
 
 ## Production Disruption
-- The mission timer's start is delayed until the Radar Dome is captured. At 200 moments, its length is about 2 minutes shorter.
+- The mission timer's start is delayed until starting paratroopers touch down. At 200 moments, its length is about 2 minutes shorter.
 - The submarine's appearance is delayed because it's actually produced. Its max health is cut by half, and it guards the area for 13 moments before moving toward the exit.
 - Victory conditions are a bit different (and at odds with the briefing).
   - Destroying the built submarine results in victory; the Sub Pen's destruction is not strictly needed.
