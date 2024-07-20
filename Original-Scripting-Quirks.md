@@ -1,5 +1,8 @@
 A small batch of notes on unintuitive behavior with original TD/RA triggers and such. Nyerguds has a neat guide specifically for [TD trigger weirdness](https://steamcommunity.com/sharedfiles/filedetails/?id=2824756756).
 
+### Bridges
+In Red Alert, fully intact bridges are swapped for the damaged alternate upon death. For this reason, bridge destruction triggers in the campaign call the "Destroy attached object" action twice.
+
 ### Destroyed
 The "Destroyed by anybody" event does not strictly mean an object has been killed. An object [that is captured](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/TIBERIANDAWN/TECHNO.CPP#L2922) ([or is sold](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/BUILDING.CPP#L3858)) also counts as "destroyed". In Red Alert, the "Entered by" event is used to check structure captures, and new events cover infiltration or thieving. In Tiberian Dawn, there is a separate trigger for victory/defeat if an object is captured/destroyed.
 
