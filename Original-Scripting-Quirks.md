@@ -14,7 +14,7 @@ Another quirk can come up when a bot is given control of duplicate unit producer
 ### Harvest
 On rare occasions, a non-harvester is given a Harvest order. This may be a goof in some cases (like in Core of the Matter) but either way, the unit will stand still even if attacked. They do not appear to be strictly idle; they can not be recruited for teams and no idle animations are played.
 
-Multiple civilians start with this in Lesson in Blood, and it may just be to keep them from wandering. The b-side of Allies #03 (Dead End) uses this for the firing squad at the first Soviet base. They stay frozen until their team leader is killed and they are all ordered to Hunt.
+Multiple civilians start with this in Lesson in Blood, and it may just be to keep them from wandering. The b-side of Allies #03 (Dead End) uses this for the firing squad at the first Soviet base. They stay frozen until their team leader is killed and they are all ordered to abandon the team and instead Hunt.
 
 ### Paradrops
 Paratroopers can not be given orders. Once dropped from the plane, [any orders are scrapped](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474) in favor of hunting (for bots) or standing idle (for humans).
