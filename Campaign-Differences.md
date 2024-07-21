@@ -86,7 +86,7 @@ Noted on B:
 
 ## 05 (Tanya's Tale)
 - The Spy's mission is timed. I don't mind its absence in ORA, for what it's worth.
-  - This countdown will keep going until Tanya leaves the map, oddly enough.
+  - A quirk of the A and C maps is that this countdown continues until Tanya leaves the map.
 - Engineers are enabled while Rocket Soldiers are disabled. Heavy Tanks are originally available to build as soon as the factory is taken but the A & C bases have Service Depots to capture too (and ORA Engineers won't have to wait on their comrades to weaken the structure).
 - USSR makes some use of a Minelayer on A & C.
 - The speeches for Tanya's freedom and evacuation are oddly different in each map.
