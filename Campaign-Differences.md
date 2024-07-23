@@ -41,7 +41,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 
 - SAM Sites don't require power, whereas the AA Guns do. It may not come up much, but some could be placed with unpowered operation in mind.
 - Medics can heal through concrete walls. It doesn't come up much because their range is short anyway. The ORA one with longer range has their "bullets" blocked.
-- Engineers can not repair bridges.
+- Engineers can not repair bridges or capture defenses.
 - Mechanic repairs are _fast_ at roughly ~5x the "heal" strength.
 
 # Allies
