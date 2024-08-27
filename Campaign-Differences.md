@@ -186,6 +186,7 @@ Noted on A:
 - Among other things, killing the Radar Dome will reinforce an APC full of Rifle Infantry that unloads near it.
 
 ## 05 (Khalkis Island/Distant Thunder)
+- The first Allied base builds Thief pairs. The island base also tends to do this.
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
@@ -194,7 +195,6 @@ Noted on A:
   - If Greece's Construction Yard was captured, the APC will move toward it and unload there.
   - If Greece still has their Construction Yard, the APC will move toward the player's start to unload.
 - The second USSR MCV comes from the starting road.
-  - A Thief pair from GoodGuy also tried their thing while I was still waiting on the MCV's LST.
 - Speech for the Radar Dome capture ("First objective met") and clearing of Allies ("Second objective met").
 
 ## 07 (Core of the Matter)
