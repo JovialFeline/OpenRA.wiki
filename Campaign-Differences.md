@@ -187,6 +187,7 @@ Noted on A:
 
 ## 05 (Khalkis Island/Distant Thunder)
 - The first Allied base builds Thief pairs. The island base also tends to do this.
+- An enemy LST can unload on the most southeastern beach.
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
