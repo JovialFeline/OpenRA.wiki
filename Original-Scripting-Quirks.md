@@ -20,7 +20,7 @@ On rare occasions, a non-harvester is given a Harvest order. This may be a goof 
 Multiple civilians start with this in Lesson in Blood, and it may just be to keep them from wandering. The b-side of Allies #03 (Dead End) uses this for the firing squad at the first Soviet base. They stay frozen until their team leader is killed and they are all ordered to abandon the team and instead Hunt.
 
 ### Paradrops
-Paratroopers can not be given orders. Once dropped from the plane, [any orders are scrapped](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474) in favor of hunting (for bots) or standing idle (for humans).
+Paratroopers can not be given orders. Once dropped from the plane, [any orders are scrapped](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1474) in favor of hunting (for bot-owned units) or standing idle (for human-owned units).
 
 Badger paradrop teams are often ordered to ["attack" a waypoint](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/AIRCRAFT.CPP#L1508-L1520) with their "payload", though not always. Badgers with a starting waypoint but no orders instead come from their country's edge and use the waypoint as a destination.
 
