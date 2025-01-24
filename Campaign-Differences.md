@@ -219,6 +219,7 @@ Noted on A:
 - Two hostage guards die when the nearby Flame Tower is destroyed.
 - Mobbing Tanya with dogs is trickier, but doable.
 - The guard by the crate maze will eventually make their way back to the hostage room. Upon arrival, they shoot a barrel near the hostages to trigger defeat.
+- The guard closest to the steel crate in the security room has Harvest orders; he is doomed to stand idle even while attacked.
 
 ## 08 (Elba Island)
 Noted on B:
