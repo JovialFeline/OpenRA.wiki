@@ -200,7 +200,7 @@ Noted on A:
 
 ## 07 (Core of the Matter)
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6d143800-c055-4bcb-b5b0-93f2e780fda5
-  - The lab structures tucked in the north pockets can each explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes). The western lab is bugged and will not explode, yet the timer is shortened as if it was.
+  - The lab structures tucked in the north pockets should each explode with a reveal at 97 and 147 moments. Either explosion cuts the mission timer by 50 moments (or 5 in-game minutes). The western lab is bugged and will not explode, yet the timer is shortened as if it was.
 
 - The security room's console does nothing.
   - The `BOOM` footprint there is set to destroy an object that does not exist: `BRL1`.
