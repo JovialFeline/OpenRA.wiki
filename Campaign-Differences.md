@@ -203,23 +203,24 @@ Noted on A:
   - The lab structures tucked in the north pockets should each explode with a reveal at 97 and 147 moments. Either explosion cuts the mission timer by 50 moments (or 5 in-game minutes). The western lab is bugged and will not explode, yet the timer is shortened as if it was.
 
 - The security room's console does nothing.
-  - The `BOOM` footprint there is set to destroy an object that does not exist: `BRL1`.
+  - A `BOOM` footprint there is set to destroy an object that does not exist: `BRL1`.
   - The Pillbox is apparently load-bearing for the Flame Towers (and vice-versa is technically true as well).
-  - The Flame Towers near Tanya spring up once all the coolant stations are used.
+  - Flame Towers near Tanya spring up once all the coolant stations are used.
 - The final console can be used by non-Engineers for some reason, including dogs.
 - If the starting USSR soldiers all die **at any point**, the mission fails.
-- The intro's timing is less forgiving.
+- The intro's timing is less forgiving (and it doesn't start with "Run for it!").
 - The (green) flares at the reactor's core are spawned by each coolant station's activation.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6f2ef02c-021e-4d84-aa7f-6dacdde8267f
-  - The Rocket Soldiers try to use the first barrel cluster as a trap, then move back to repeat this with the second cluster.
-  - The rockets will _not_ retreat if a line in the crate maze has been crossed, just behind the barrel shooter nearby.
+  - Rocket Soldiers try to use the first barrel cluster as a trap, then move back to repeat this with the second cluster.
+  - The rockets will not retreat if a line in the crate maze has been crossed, slightly north of the crate maze guard.
+  - They will also not retreat if they're the ones to detonate the barrels, but this does not seem intended.
 
 - The hostage guards are ordered to Area Guard and can be baited into a firing line.
 - Two hostage guards die when the nearby Flame Tower is destroyed.
 - Mobbing Tanya with dogs is trickier, but doable.
 - The guard by the crate maze will eventually make their way back to the hostage room. Upon arrival, they shoot a barrel near the hostages to trigger defeat.
-- The guard closest to the steel crate in the security room has Harvest orders; he is doomed to stand idle even while attacked.
+- The guard closest to the steel crate in the security room has Harvest orders; he is doomed to stand idle even while attacked. He was skipped in the ORA version, and I don't think that was an accident.
 
 ## 08 (Elba Island)
 Noted on B:
