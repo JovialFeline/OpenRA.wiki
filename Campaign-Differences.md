@@ -32,7 +32,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
   - Units set to Area Guard [can move some distance to intercept intruders](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/FOOT.CPP#L967) before they return to their starting point.
   - Sticky units avoid movement even if damaged. A Defend stance should give similar behavior.
 
-## Unit Differences
+## Unit/Structure Differences
 
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
 
@@ -40,6 +40,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
   - On the other hand, dogs with Area Guard orders have a wide guard range covering ~9 cells. (The rules have it set to 7 but the calculations may be different than in ORA.)
 
 - SAM Sites don't require power, whereas the AA Guns do. It may not come up much, but some could be placed with unpowered operation in mind.
+- Hospitals can't be captured. (Shock Therapy is an uncommon example where the player can use one.)
 - Medics can heal through concrete walls. It doesn't come up much because their range is short anyway. The ORA one with longer range has their "bullets" blocked.
 - Engineers can not repair bridges or capture defenses.
 - Mechanic repairs are _fast_ at roughly ~5x the "heal" strength.
