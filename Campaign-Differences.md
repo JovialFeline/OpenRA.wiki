@@ -349,6 +349,7 @@ Noted on A:
 - When the Soviets first lose five units, another five Shock Troopers are dropped.
   - In ORA, this is swapped for a five-trooper drop that happens when both northern Pillboxes are killed, and again when both lone cabins are killed.
 - Other Shock Trooper reinforcements by air are (slowly) done by Chinooks, instead of Badgers like the starting force.
+- If the Radar Dome is destroyed rather than captured, a Chinook unloads Shock Troopers nearby.
 - Panicky civilians keep retreating once calm. This could be mimicked with OnIdle.
 - The southwest village lacks a bombing run of its own.
 - Wiping out all civilians (that have reinforced so far) is required.
