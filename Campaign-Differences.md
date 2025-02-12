@@ -348,7 +348,6 @@ Noted on A:
 - When the Soviets first lose five units, another five Shock Troopers are dropped.
   - In ORA, this is swapped for a five-trooper drop that happens when both northern Pillboxes are killed, and again when both lone cabins are killed.
 - Other Shock Trooper reinforcements by air are (slowly) done by Chinooks, instead of Badgers like the starting force.
-- Civilian reinforcements for the northeast village are triggered by structure damage instead of proximity.
 - Panicky civilians keep retreating once calm. This could be mimicked with OnIdle.
 - The southwest village lacks a bombing run of its own.
 - Wiping out all civilians (that have reinforced so far) is required.
@@ -357,4 +356,4 @@ Noted on A:
   - The northeast village _can_ be entirely ignored in both, but it's painful to fight Pillboxes and Artillery units with only infantry.
 - Destroyers are reinforced near the southern base, 50 moments after the Missile Submarines arrive.
   - These are owned by Multi2 and their destruction is not necessary. They happen to be hostile to all other teams.
-- Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me.
+- Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me, triggered by the northern village reveal.
