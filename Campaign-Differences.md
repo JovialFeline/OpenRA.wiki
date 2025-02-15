@@ -71,6 +71,7 @@ Noted on A:
 - The Forward Command's death triggers a self-destruct for the base's power plants. Tanya's Tale (A) does a similar thing later.
 - A pair of soldiers Hunt their way to Tanya at the start. One near Waypoint 12 starts with a Hunt order, and the other at Waypoint 1 is ordered through a trigger (`set1`). The second in ORA basically has Area Guard orders, which is a close match.
 - No Grenadiers unload from the LST.
+- Near the laboratory building, there is a ford next to some barrels. The V2 launcher is set to fire on these barrels when Allies approach the ford, though it is ignored because the barrels are on the V2's team.
 
 Noted on B:
 - There's an unmarked timer (`2lng`) that could fail the mission. Original Tanya can't demolish tanks and at 350 moments, three Heavy Tanks are spawned near the last bridge to Hunt.
