@@ -6,12 +6,12 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 
 # General
 ## AI Behavior
-- The AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. `soviet-02` works as an example. Source code for this [can be viewed here](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TECHNO.CPP#L5007).
+- The AI tends to have idle units defend their structures (and Ore Trucks) that are attacked, and this isn't always the case in ORA. `soviet-02` works as an example. Source code for this [can be viewed here](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/TECHNO.CPP#L5007).
   - This can have unintended effects, like Stavros attempting to defend invincible Chronospheres in Mousetrap.
   - Structures with weapons won't call for help.
   - Attacks by aircraft, defense structures, or dead units don't trigger this.
   - Demolish can trigger a response.
-- As in Tiberian Dawn, heavy vehicles will often attempt to crush infantry [if conditions allow for it](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/UNIT.CPP#L1186).
+- As in Tiberian Dawn, heavy vehicles will often attempt to crush infantry [if conditions allow for it](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/UNIT.CPP#L1186).
   - This includes Ore Trucks, which are sometimes triggered to Hunt (by fire sales in particular).
 - Mines are sometimes used, either by the mapper or a Minelayer. When placed, the AI will often avoid them as if they are solid barriers. This is true even if the mine is hostile and they _should_ have no idea it exists.
   - An extreme example of this is an LST that refuses to unload onto a mined beach. ![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
@@ -29,7 +29,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 
 - It's common that maps include units with orders like Hunt or Sticky attached, rather than the default Guard.
   - These units won't be recruited for teams, such as the ones used for patrols or attack waves. They can still be affected by Hunt orders given by fire sales or an All To Hunt trigger.
-  - Units set to Area Guard [can move some distance to intercept intruders](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/FOOT.CPP#L967) before they return to their starting point.
+  - Units set to Area Guard [can move some distance to intercept intruders](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/FOOT.CPP#L967) before they return to their starting point.
   - Sticky units avoid movement even if damaged. A Defend stance should give similar behavior.
 
 ## Unit/Structure Differences
@@ -116,7 +116,7 @@ Noted on C:
 - 70 moments after the northern base is attacked, USSR can reinforce a pair of Heavy Tanks by LST to the nearby beach (Waypoint 19). This is canceled if the Sub Pen is killed/captured before that time.
 
 ## 06 (Iron Curtain Infiltration)
-- Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. ([This does not continue](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/BUILDING.CPP#L5287) if the structure is captured or removed afterward.)
+- Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. ([This does not continue](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/BUILDING.CPP#L5287) if the structure is captured or removed afterward.)
 - Greece starts with 8500 in cash, not 5000.
 - "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
 - USSR can begin a fire sale if their Refinery, War Factory, and Construction Yard are wiped out. To prevent this sale from "destroying" the centers and failing the mission, this is skipped if the spy objective is unfinished.
@@ -176,7 +176,7 @@ Noted on A:
 - Trivia but there are unused LST teams that unload at the beaches near the Soviet base. They could be fun to enable for a Hard addition alongside other things.
 
 Noted on B:
-- The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Remastered_Collection/blob/7d496e8a633a8bbf8a14b65f490b4d21fa32ca03/REDALERT/TEVENT.CPP#L337) no Construction Yard, War Factory, Airfield, or either Barracks type.
+- The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/TEVENT.CPP#L337) no Construction Yard, War Factory, Airfield, or either Barracks type.
 
 ## 03 (Covert Cleanup)
 - Dogs aren't nearly as quick and likely to kill the spy early. In ORA, the dogs are able to reach him as he runs from the first church.
