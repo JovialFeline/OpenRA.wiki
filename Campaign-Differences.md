@@ -318,6 +318,7 @@ Noted on A:
 # Aftermath Allies
 
 ## In the Nick of Time
+- The mission can fail if all scientists die, rather than any one of them.
 - Civilians galore. They do little but provide incidental vision.
 - The scientists reinforce from their hiding place when the structure is attacked or infiltrated, rather than approached.
 - The northern Chinook is triggered by destroying some barrels rather than hitting a footprint.
