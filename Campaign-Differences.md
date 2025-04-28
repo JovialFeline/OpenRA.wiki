@@ -58,7 +58,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 ## 02 (Five to One)
 
 - The owner of the convoy path guards, BadGuy, will Hunt along with USSR once the Soviet base is destroyed. This is done through a fire sale, so even Soviets with Sticky orders will Hunt.
-- Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first Refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
+- Greece has a silly amount of reinforcements. A Ranger and 3 Rifle Infantry are reinforced when 3, 10, 30, 60, and 120 moments have passed. They also reinforce when Greece builds their first Power Plant, and again when Greece builds their first refinery. ORA is more modest and reinforces this team twice (or thrice on Tough Guy, where this team replaces the MCV).
 - Some barrels by the start area will self-destruct when the nearby Grenadier with Sticky orders is killed. (This gets goofy if he's on the other side of the map because of the fire sale.)
 - No flak units, of course.
 - The original Rifle Infantry get to show off how quickly they can destroy structures. It might be nice to throw in some Rocket Soldiers for ORA's Tough Guy difficulty in some way. Tiberian Dawn's first Nod mission in ORA seems to do a similar thing for the same reason.
@@ -83,7 +83,7 @@ Noted on B:
 - The firing squad is given Harvest orders at the start to freeze them in place. Once their leader is killed, they will abandon those orders to Hunt.
 
 ## 04 (Ten to One)
-- USSR starts a fire sale once they lose their Barracks, War Factory, Refinery, and Construction Yard.
+- USSR starts a fire sale once they lose their Barracks, War Factory, refinery, and Construction Yard.
 - Doesn't have the neat convoy or that objective.
 
 ## 05 (Tanya's Tale)
@@ -107,7 +107,7 @@ Noted on A:
 - There's a (pointless?) Chinook reinforcement if the Radar Dome is captured. It's the same Chinook reinforced when Tanya kills all the SAM Sites.
 
 Noted on B:
-- USSR begins autocreation 100 moments (or ~300s) after a Refinery is built, not 60s after the LSTs reinforce.
+- USSR begins autocreation 100 moments (or ~300s) after a refinery is built/captured for the player, not 60s after the LSTs reinforce.
 - Paratroopers, and an LST landing group (Waypoint 49).
 
 Noted on C:
@@ -119,7 +119,7 @@ Noted on C:
 - Since they have the same owner, infiltration of the first Radar Dome makes patrols by the Soviet Tech Centers share vision. Handy. ([This does not continue](https://github.com/electronicarts/CnC_Remastered_Collection/blob/master/REDALERT/BUILDING.CPP#L5287) if the structure is captured or removed afterward.)
 - Greece starts with 8500 in cash, not 5000.
 - "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
-- USSR can begin a fire sale if their Refinery, War Factory, and Construction Yard are wiped out. To prevent this sale from "destroying" the centers and failing the mission, this is skipped if the spy objective is unfinished.
+- USSR can begin a fire sale if their refinery, War Factory, and Construction Yard are wiped out. To prevent this sale from "destroying" the centers and failing the mission, this is skipped if the spy objective is unfinished.
 
 Noted on A:
 - A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. If given simple Hunt orders, they would usually retaliate when attacked.
@@ -133,7 +133,7 @@ Noted on B:
 ## 08 (Protect the Chronosphere)
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
-- Autocreation does not begin until 40 moments after USSR has built a Refinery. USSR doesn't start constructing buildings until 40 moments after Greece has "built" their Construction Yard. Construction can also start if the USSR base is attacked.
+- Autocreation does not begin until 40 moments after USSR has built a refinery. USSR doesn't start constructing buildings until 40 moments after Greece has "built" their Construction Yard. Construction can also start if the USSR base is attacked.
 - The `MISS` on the island can't be repaired/captured, though there is a trigger to send Longbow teams (from England) at the Soviets if it's done. I'm told this was enabled in the remaster.
 
 ## 09 (Extract Kosygin)
@@ -193,7 +193,7 @@ Noted on A:
 - Patrolling Destroyers tend to rocket the player base on land as they sail by, rather than commit to an attack.
 - There is a steel (heal) crate on a small island, easily gathered by paratroopers.
 - The Allies use a Minelayer in the northwest corner, and a duo on the main island.
-- The owner of the northern base, Greece, starts a fire sale once the Turrets and Refinery are lost.
+- The owner of the northern base, Greece, starts a fire sale once the Turrets and refinery are lost.
 - Greece will reinforce an APC from the northern road 100 moments after its Barracks and Construction Yard are lost. This APC is full of Engineers with orders to capture buildings near their unload point.
   - If Greece's Construction Yard was captured, the APC will move toward it and unload there.
   - If Greece still has their Construction Yard, the APC will move toward the player's start to unload.
