@@ -121,6 +121,7 @@ Noted on C:
 - Greece starts with 8500 in cash, not 5000.
 - "First objective met" speech once a Spy grabs the Iron Curtain data. There's also a speech upon failure ("Objective not met").
 - USSR can begin a fire sale if their refinery, War Factory, and Construction Yard are wiped out. To prevent this sale from "destroying" the centers and failing the mission, this is skipped if the spy objective is unfinished.
+- Airfields are buildable with a captured Construction Yard.
 
 Noted on A:
 - A good deal of the early Soviet soldiers are focused on hitting structures and nothing else. If given simple Hunt orders, they would usually retaliate when attacked.
