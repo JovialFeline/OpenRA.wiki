@@ -133,6 +133,8 @@ Noted on B:
 - Lots of differences. I'd like to patch up the difficulty on the ORA version and call it a day.
 
 ## 08 (Protect the Chronosphere)
+- Bombers only target power plants.
+
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
 - Autocreation does not begin until 40 moments after USSR has built a refinery. USSR doesn't start constructing buildings until 40 moments after Greece has "built" their Construction Yard. Construction can also start if the USSR base is attacked.
