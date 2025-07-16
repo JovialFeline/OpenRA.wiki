@@ -68,6 +68,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 - Doesn't have those neat alarm triggers.
 
 Noted on A:
+- Paradrop is `E1, E1, E2`.
 - Unlike B, no map reveal when the Radar Dome is captured.
 - The Forward Command's death triggers a self-destruct for the base's power plants. Tanya's Tale (A) does a similar thing later.
 - A pair of soldiers Hunt their way to Tanya at the start. One near Waypoint 12 starts with a Hunt order, and the other at Waypoint 1 is ordered through a trigger (`set1`). The second in ORA basically has Area Guard orders, which is a close match.
