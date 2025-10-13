@@ -207,15 +207,15 @@ Noted on A:
 
 ## 07 (Core of the Matter)
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6d143800-c055-4bcb-b5b0-93f2e780fda5
-  - The lab structures tucked in the north pockets are each set to explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes). The western lab is bugged and will not explode, yet the timer is shortens as if the explosion is successful.
+  - The lab structures tucked in the north pockets are each set to explode with a reveal at 97 and 147 moments. Each explosion cuts the mission timer by 50 moments (or 5 in-game minutes). The western lab is bugged and will not explode, yet the timer shortens as if the explosion is successful.
 
 - The security room's console does nothing.
   - A `BOOM` footprint there is set to destroy an object that does not exist: `BRL1`.
-  - If any Allied Pillbox or Flame Tower dies, the rest follow suit. Curiously, two of the prisoner guards will also die.
+  - If any Pillbox or Flame Tower dies, the rest follow suit. Curiously, two of the prisoner guards will also die.
   - Flame Towers near Tanya spring up once all the coolant stations are used.
 - The final console can be used by non-Engineers, including dogs.
 - If the starting USSR soldiers all die **at any point**, the mission fails.
-- The intro's timing is less forgiving (and starts with the "Run for it!" text). A Pillbox firing sound also seems to be triggered at the start, but I don't hear a thing.
+- The intro's timing is less forgiving (and starts with the "Run for it!" text). A Pillbox firing sound also seems to be triggered at the start, but I hear nothing.
 - The (green) flares at the reactor's core are spawned by each coolant station's activation.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/6f2ef02c-021e-4d84-aa7f-6dacdde8267f
@@ -224,9 +224,9 @@ Noted on A:
   - They will also not retreat if they are the ones to detonate the barrels, but this does not seem intended.
 
 - The prisoner guards are ordered to Area Guard and can be baited into a firing line. The same goes for the dog guard.
-- Mobbing Tanya with dogs is trickier, but doable.
+- Mobbing Tanya with slower RA1 dogs is trickier, but doable.
 - The guard by the crate maze will eventually make their way back to the hostage room. Upon arrival, they shoot a barrel near the hostages to trigger defeat.
-- The guard closest to the steel crate in the security room has Harvest orders; he is doomed to stand idle even while attacked. He was skipped in the ORA version, and I don't think that was an accident.
+- The guard closest to the steel crate in the security room has Harvest orders; he is doomed to stand idle even while attacked. He was skipped in the first ORA version, and I don't think that was an accident.
 - The remaining security room guards have Sticky orders, aside from the one near barrels. That particular guard will blow up the closest barrel if the nearby reveal trigger is activated.
 
 ## 08 (Elba Island)
