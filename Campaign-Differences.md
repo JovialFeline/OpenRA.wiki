@@ -363,6 +363,8 @@ Noted on A:
   - In ORA, the civilians don't have the `MustBeDestroyed` trait checked by `HasRequiredUnits()`.
   - In both, village structures don't need to be destroyed.
   - The northeast village _can_ be entirely ignored in both, but it's painful to fight Pillboxes and Artillery units with only infantry.
+- A pair of infantry are reinforced at the northwest Allied base whenever their pillboxes, sandbag guards, power plant, or hospital are attacked. This repeats until either tent is destroyed/captured. (`outd`/`clr`)
+  - Current Shock Therapy reinforces a larger one-time infantry force when Soviets enter the sandbagged entrance.
 - Destroyers are reinforced near the southern base, 50 moments after the Missile Submarines arrive.
   - These are owned by Multi2 and their destruction is not necessary. They happen to be hostile to all other teams.
 - Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me, triggered by the northern village reveal.
