@@ -343,7 +343,8 @@ See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comme
   - A flare is dropped at Waypoint 46, by the Radar Dome.
   - Greece's reinforcements are 4 Medium Tanks, 2 Artillery, and 2 Chrono Tanks. ORA gives 2 Light Tanks, 1 Medium Tank, 2 Artillery. The idle civilians from the hospital can [block them sometimes and cause oddities](https://github.com/JovialFeline/OpenRA/assets/4985264/bd2c7f34-913b-491b-8a91-115bd0f5c0fc).
   - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
-- The Soviets are more active, sending autocreate teams to the Allied base, and two Demolition Truck attacks against the Super Tanks.
+- The Soviets are more active, sending autocreate teams to the Allied base and at least one Demolition Truck attack against the Super Tanks (team `SOV2`).
+- The area around the starting Sub Pen is revealed when the two Flame Towers are destroyed (`REV1`). This includes Waypoint 7, which shows the V2 launcher near the reveal's edge.
 
 ## Production Disruption
 - The mission timer's start is delayed until starting paratroopers touch down. At 200 moments, its length is about 2 minutes shorter.
