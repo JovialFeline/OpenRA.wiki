@@ -331,13 +331,15 @@ Noted on A:
 
 ## Monster Tank Madness
 - The V2 by the Sub Pen doesn't do much.
-- Simple "Objective met" speeches for Demetri's rescue and the infiltration.
+- Simple "Objective met" speeches for Demitri's rescue and the infiltration.
 - If the Allied Barracks is destroyed (or sold), a Spy duo is reinforced with a Chinook to make the mission still doable.
-- Once Demetri is evacuated:
+- Once Demitri's hiding place is approached (`DTRI`), 2 rifle soldiers and a Heavy Tank move to guard the nearby ford at Waypoint 24.
+- Once Demitri is evacuated:
   - Soviets reinforce paratroopers at Waypoint 43, near the west end of the Allies' base.
   - A flare is dropped at Waypoint 46, by the Radar Dome.
   - Greece's reinforcements are 4 Medium Tanks, 2 Artillery, and 2 Chrono Tanks. ORA gives 2 Light Tanks, 1 Medium Tank, 2 Artillery. The idle civilians from the hospital can [block them sometimes and cause oddities](https://github.com/JovialFeline/OpenRA/assets/4985264/bd2c7f34-913b-491b-8a91-115bd0f5c0fc).
   - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
+- The Soviets are more active, sending autocreate teams to the Allied base, and two Demolition Truck attacks against the Super Tanks.
 
 ## Production Disruption
 - The mission timer's start is delayed until starting paratroopers touch down. At 200 moments, its length is about 2 minutes shorter.
