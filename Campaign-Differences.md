@@ -309,6 +309,9 @@ Noted on A:
 
 # Counterstrike Soviets
 
+## Proving Grounds
+See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comments for a list.
+
 ## Soviet Soldier Volkov & Chitzkoi
 - No Medium Tank in the village.
 - The attackers from Greece insist on running past the Soviets' armor to focus on structures. My vehicles mostly took friendly fire damage.
