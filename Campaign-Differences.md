@@ -377,6 +377,6 @@ See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comme
 - Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me, triggered by the northern village reveal.
 
 ## Situation Critical
-- Missile Subs have noticeably less range than their ORA counterparts, which can attack the center silos.
+- Missile Submarines have noticeably less range than their ORA counterparts, which can attack the center silos.
 - The delay between the bombing run and victory is much longer.
 - [PR 22130](https://github.com/OpenRA/OpenRA/pull/22130) added some minor conveniences to ORA.
