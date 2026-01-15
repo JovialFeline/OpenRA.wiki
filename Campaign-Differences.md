@@ -345,6 +345,7 @@ See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comme
   - If the Radar Dome has been or is now infiltrated, the entire map is revealed.
 - The Soviets are more active, sending autocreate teams to the Allied base and at least one Demolition Truck attack against the Super Tanks (team `SOV2`).
 - The area around the starting Sub Pen is revealed when the two Flame Towers are destroyed (`REV1`). This includes Waypoint 7, which shows the V2 launcher near the reveal's edge.
+- After reprogramming, one of the Super Tanks "crushes" a Flame Tower at the southern base (`BOM1`).
 
 ## Production Disruption
 - The mission timer's start is delayed until starting paratroopers touch down. At 200 moments, its length is about 2 minutes shorter.
