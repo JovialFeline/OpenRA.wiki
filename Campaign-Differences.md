@@ -135,7 +135,7 @@ Noted on B:
 
 ## 08 (Protect the Chronosphere)
 - Bombers only target power plants.
-  - https://github.com/OpenRA/OpenRA/pull/21970 has mostly changed ORA to this behavior, but Hard enables other structures to be targeted.
+  - [PR 21970](https://github.com/OpenRA/OpenRA/pull/21970) has mostly changed ORA to this behavior, but Hard enables targeting other structures.
 
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
@@ -371,3 +371,8 @@ Noted on A:
 - Destroyers are reinforced near the southern base, 50 moments after the Missile Submarines arrive.
   - These are owned by Multi2 and their destruction is not necessary. They happen to be hostile to all other teams.
 - Some "STOP THEM!" and "DESTROY THE TOWN!" text that feels redundant to me, triggered by the northern village reveal.
+
+## Situation Critical
+- Missile Subs have noticeably less range than their ORA counterparts, which can attack the center silos.
+- The delay between the bombing run and victory is much longer.
+- [PR 22130](https://github.com/OpenRA/OpenRA/pull/22130) added some minor conveniences to ORA.
