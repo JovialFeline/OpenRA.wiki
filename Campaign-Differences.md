@@ -34,6 +34,8 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
 
 ## Unit/Structure Differences
 
+- It appears impossible to order vehicles to crush Neutral infantry.
+
 - Dogs are slower, which is easy to appreciate when Spy missions are involved even if the Spy is slower too. ORA's Infiltration is notable for slowing dogs.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/1569a89d-f9cb-445d-a4b8-75c83a4fb7db
