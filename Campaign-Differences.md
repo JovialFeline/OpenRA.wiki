@@ -349,6 +349,16 @@ See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comme
 - The area around the starting Sub Pen is revealed when the two Flame Towers are destroyed (`REV1`). This includes Waypoint 7, which shows the V2 launcher near the reveal's edge.
 - After reprogramming, one of the Super Tanks "crushes" a Flame Tower at the southern base (`BOM1`).
 
+## Negotiations
+(Some other details are different so the map works smoothly in ORA. [See 20975](https://github.com/OpenRA/OpenRA/pull/20975) and its update comments.)
+
+- Only four hostages can be escorted to safety.
+- The Guide can not be escorted back to the church with the rest of the civilians. Instead, he tries to either stay by the hostage fencing or follow Tanya until the mission's end.
+- Soviets can produce Tesla Tanks or Shock Troopers as soon as their War Factory is up. Service Depots or Soviet Tech Centers are not needed.
+- The General's flare is not announced.
+- Hostages practically hug Tanya rather than trailing ~2 cells away.
+- The Soviet Chinook arrives from a random northern edge cell, so its timing will vary.
+
 ## Production Disruption
 - The mission timer's start is delayed until starting paratroopers touch down. At 200 moments, its length is about 2 minutes shorter.
 - The submarine's appearance is delayed because it's actually produced. Its max health is cut by half, and it guards the area for 13 moments before moving toward the exit.
