@@ -100,10 +100,10 @@ Noted on B:
   - A: "Tanya rescued" once the helicopter evacuates Tanya. There is no speech triggered by infiltration.
   - B: "Tanya freed" after the prison is infiltrated. There is no speech for her evacuation.
   - C: "Tanya freed" after the prison is infiltrated and "Tanya rescued" for the evacuation.
+- The Allied reinforcement speeches are more specific than usual. A and C use "Allied reinforcements have arrived from the north." B uses the south line.
 - There are some death sounds mixed in with Tanya's shooting rampage.
 
 Noted on A:
-- Rather than the standard speech, the Allied backup is signaled by "Allied reinforcements have arrived from the north."
 - USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death. The cause is unclear to me.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/172156a0-6316-41fe-8310-00535d36d3e5
