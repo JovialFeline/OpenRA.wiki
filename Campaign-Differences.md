@@ -317,7 +317,6 @@ Noted on A:
 See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comments for a list.
 
 ## Soviet Soldier Volkov & Chitzkoi
-- No Medium Tank in the village.
 - The attackers from Greece insist on running past the Soviets' armor to focus on structures. My vehicles mostly took friendly fire damage.
 - Paradropped soldiers can be harmed while airborne in RA '96, and barrels in the northwest corner showcase this.
 - The harvesters are triggered to self-destruct if both Refineries are destroyed. This might have to do with the next bit.
