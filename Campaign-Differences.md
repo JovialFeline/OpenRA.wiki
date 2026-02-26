@@ -17,7 +17,7 @@ A timing note: the word "moment" is used to talk about triggers and timers. At R
   - An extreme example of this is an LST that refuses to unload onto a mined beach. ![BeachMineStrip](https://github.com/JovialFeline/OpenRA/assets/4985264/b1ec0657-6f20-4301-8441-d3d0b856c74a)
 
 ## Scripted Stuff
-- [Fire sale behavior](https://cnc.fandom.com/wiki/Fire_sale) is often missing from ORA, where a bot will sell all buildings they own, and remaining units are ordered to Hunt.
+- Fire sale behavior is often missing from ORA. When a [mission triggers this](https://github.com/electronicarts/CnC_Red_Alert/blob/main/CODE/TACTION.CPP#L635), the bot [will sell all buildings they own and any remaining units are ordered to Hunt](https://github.com/electronicarts/CnC_Red_Alert/blob/main/CODE/HOUSE.CPP#L4733). This hunt order [cancels previous assignments given to the unit](https://github.com/electronicarts/CnC_Red_Alert/blob/main/CODE/HOUSE.CPP#L7342).
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/9a50a4f4-b1db-4199-be7c-c35fcf85db24
   - Teams will (always?) wait for all living members to arrive at their current goal before moving on to the next order. This is more obvious with mixed infantry/vehicle teams.
