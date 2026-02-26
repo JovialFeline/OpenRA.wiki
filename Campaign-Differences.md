@@ -194,6 +194,7 @@ Noted on A:
 
 Noted on B:
 - The Allies have a fire sale once they no longer have "factories". [This specifically means](https://github.com/electronicarts/CnC_Red_Alert/blob/main/CODE/TEVENT.CPP#L340) no Construction Yard, War Factory, Airfield, or either Barracks type.
+- The transport TRUK starts near the corner church rather than the enemy Construction Yard.
 
 ## 03 (Covert Cleanup)
 - Dogs aren't nearly as quick and likely to kill the spy early. In ORA, the dogs are able to reach him as he runs from the first church.
