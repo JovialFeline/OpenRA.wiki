@@ -141,6 +141,8 @@ Noted on B:
 ## 08 (Protect the Chronosphere)
 - Bombers only target power plants.
   - [PR 21970](https://github.com/OpenRA/OpenRA/pull/21970) has mostly changed ORA to this behavior, but Hard enables targeting other structures.
+
+Noted on A:
 - A heal crate sits under the Allies' Radar Dome.
 
 Noted on B:
