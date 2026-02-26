@@ -188,7 +188,8 @@ Noted on B:
 
 Noted on A:
 - The bridge guy doesn't commit to crossing on his own, but I may prefer the ORA version.
-- The Allies have a fire sale once all their non-defense structures are lost.
+- The Allies have a fire sale once all their non-defense structures are lost. (Specifically when Greece loses all buildings; GoodGuy owns the turrets.)
+- A lone rifle is reinforced at the tent once it is attacked.
 - Trivia but there are unused LST teams that unload at the beaches near the Soviet base. They could be fun to enable for a Hard addition alongside other things.
 
 Noted on B:
