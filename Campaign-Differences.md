@@ -141,6 +141,7 @@ Noted on B:
 ## 08 (Protect the Chronosphere)
 - Bombers only target power plants.
   - [PR 21970](https://github.com/OpenRA/OpenRA/pull/21970) has mostly changed ORA to this behavior, but Hard enables targeting other structures.
+- A heal crate sits under the Allies' Radar Dome.
 
 Noted on B:
 - Some Grenadiers will set a flare near a gem patch (Waypoints 78 & 79). Afterward, an LST will unload troops at Waypoint 80.
