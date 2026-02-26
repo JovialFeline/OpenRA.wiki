@@ -151,6 +151,8 @@ Noted on B:
 ## 09 (Extract Kosygin)
 - Among other things, USSR autocreation is delayed until tagged patrols or buildings are attacked. This felt relaxed.
 - USSR does not treat Kosygin's owner (BadGuy) as an enemy, while Turkey's dogs certainly do.
+- Turkey has control of the dogs in each map, whereas ORA dogs are owned by USSR.
+- ORA has two patrol dogs for the southern gate start outside the trees. Functionally, this doesn't change much. Guessing this was so the dogs were easier to spot/tweak in the editor.
 
 Noted on B:
 - Turkey's dogs may require force-fire to kill; they're mutually allied with Greece. On A, they are friendly to Greece but Greece treats them as hostile.
