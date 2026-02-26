@@ -104,7 +104,8 @@ Noted on B:
 - There are some death sounds mixed in with Tanya's shooting rampage.
 
 Noted on A:
-- USSR can sometimes decide to suddenly produce Yaks and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death. The cause is unclear to me.
+- USSR can sometimes decide to produce Yaks early and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death. The production's cause is unclear to me.
+- The eastern gate does not have a dog and handler.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/172156a0-6316-41fe-8310-00535d36d3e5
   - A wild destruction trigger that trips when destroying a Power Plant in the west-most base area _if_ the Forward Command is dead first.
