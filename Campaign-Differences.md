@@ -2,7 +2,7 @@ Notes made during an RA '96 replay of differences between the campaign and what'
 
 I want to omit things that are done differently for ease of coding/maintenance (how bots produce teams, and the cool use of skirmish AI for Soviet-05) or stuff that will have to wait for a feature if it ever gets done (like Five to One's base persistence).
 
-A timing note: the word "moment" is used to talk about triggers and timers. At Red Alert's usual 5/7 speed, which seems the basis for OpenRA's own speed, each moment is 3 real-world seconds long (by my reckoning). While the original guides and editors note the span as 6s, that appears to be measured at the painfully slow 3/7 speed.
+A timing note: I use the word "moment" to talk about triggers and timers. At Red Alert's usual 5/7 speed, each moment is 3 real-world seconds long by my reckoning. While the original guides note the span as 6s, that seems to be measured at the painfully slow 3/7 speed. The 5/7 speed appears to be the basis for OpenRA's own speed, so expect ORA timers to be `moments * 3` or close to it.
 
 # General
 ## AI Behavior
