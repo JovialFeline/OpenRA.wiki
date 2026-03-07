@@ -388,7 +388,7 @@ See [PR 21894](https://github.com/OpenRA/OpenRA/pull/21894) and its update comme
 - Soviets LSTs reinforce immediately after the Radar Dome's capture, but their starting waypoint is several cells north.
 - The Demolition Truck is noticeably weaker in '96 and using _one_ to destroy both Flame Towers doesn't seem doable. Rocket Soldiers can outrange the towers though.
 - ![ProductionDisruption_HuntWalls](https://github.com/JovialFeline/OpenRA/assets/4985264/5b96a01d-bbe5-41a0-8a7d-741ae115991f)
-  - All of USSR is triggered to Hunt once Greece moves within the USSR base walls, though the shifting can mess with this. 
+  - All of USSR is triggered to Hunt once Greece moves within the USSR base walls, though the shifting can mess with this. This will not occur if the Forward Command is destroyed, since that already begins a fire sale.
 - The bridge begins intact and is destroyed by a Soviet soldier (with a reveal) as the southern Flame Towers are revealed. ORA Demolition Trucks have a much wider range to torch the soldier, and that was probably a factor. The bridge also can not be repaired.
   - That trigger for the soldier's demolition and reveal (`BRDG`) seems bugged. Waypoint 25, the out-of-bounds submarine goal, is used for the reveal instead of Waypoint 5 at the bridge.
 
