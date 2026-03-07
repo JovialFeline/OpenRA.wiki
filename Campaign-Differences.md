@@ -204,6 +204,7 @@ Noted on B:
 Noted on A:
 - There's a bit more to the help called by civilians (who must escape to call it), including an APC and Chinook both full of Rocket Soldiers. The help is skipped if the Radar Dome has been killed.
 - Among other things, killing the Radar Dome will reinforce an APC full of Rifle Infantry that unloads near it.
+- Missing crates. Cash at the church and a heal directly east of that at the red house.
 
 ## 05 (Khalkis Island/Distant Thunder)
 - The first Allied base builds Thief pairs. The island base also tends to do this.
