@@ -205,6 +205,16 @@ Noted on A:
 - There's a bit more to the help called by civilians (who must escape to call it), including an APC and Chinook both full of Rocket Soldiers. The help is skipped if the Radar Dome has been killed.
 - Among other things, killing the Radar Dome will reinforce an APC full of Rifle Infantry that unloads near it.
 - Missing crates. Cash at the church and a heal directly east of that at the red house.
+- 10000 starting cash rather than 5000.
+
+Noted on B:
+- 6000 starting cash rather than 5000.
+- Heal crate under the village church.
+- While the A side has no speeches, B has a few.
+  - "Allied reinforcements have arrived" whenever a Radar Dome team arrives.
+  - "First objective met" once the dome is destroyed.
+  - "Second objective met" once Greece is wiped out.
+- Greece starts a fire sale once the starting War Factory, Barracks, Refinery, and Construction Yard have been destroyed. (Only the Barracks and Refinery are flagged for rebuilding.)
 
 ## 05 (Khalkis Island/Distant Thunder)
 - The first Allied base builds Thief pairs. The island base also tends to do this.
