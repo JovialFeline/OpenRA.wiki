@@ -284,6 +284,10 @@ Noted on A:
 - Two money crates on the small NW island. Easily grabbed by paratroopers once they're sighted (if the plane chooses a good path anyway).
 - Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
 
+## 13 (Capture the Chronosphere)
+Noted on A:
+ - USSR has access to Iron Curtain.
+
 # Counterstrike Allies
 
 ## Fall of Greece 1: Personal War
