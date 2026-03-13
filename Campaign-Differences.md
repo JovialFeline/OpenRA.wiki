@@ -285,8 +285,7 @@ Noted on A:
 - Some rubble near the ambush point is (unintentionally?) passable here, but not in ORA.
 
 ## 13 (Capture the Chronosphere)
-Noted on A:
- - USSR has access to Iron Curtain.
+- USSR has accesss to the Iron Curtain.
 
 # Counterstrike Allies
 
