@@ -101,7 +101,6 @@ Noted on B:
   - B: "Tanya freed" after the prison is infiltrated. There is no speech for her evacuation.
   - C: "Tanya freed" after the prison is infiltrated and "Tanya rescued" for the evacuation.
 - The Allied reinforcement speeches are more specific than usual. A and C use "Allied reinforcements have arrived from the north." B uses the south line.
-- There are some death sounds mixed in with Tanya's shooting rampage.
 
 Noted on A:
 - USSR can sometimes decide to produce Yaks early and fly them at Tanya once the Spy infiltrates, almost guaranteeing her death. The production's cause is unclear to me.
