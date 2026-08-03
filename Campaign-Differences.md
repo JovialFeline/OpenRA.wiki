@@ -169,6 +169,13 @@ Noted on B:
 - Engineers are team GoodGuy and can't trigger Tanya (or anything other than consoles), which ended a run that was already unfortunate.
 - Dogs' guard range can make a Spy feel useless for scouting unless friendly rifles are nearby.
 - Enemy infantry can block a Spy from entering their cell.
+- The starting attacks are a bit different:
+ - The shorter infantry range compared to ORA makes it much easier to keep everybody unharmed, and Engineers don't risk getting shot "through" the elevator walls.
+ - Two dogs (including the one that starts near tanks) immediately hunt.
+ - A guard in the southeast corner of the start room is on Area Guard duty. They do not take long to begin attacking.
+ - The guards in the southwest corner will begin to patrol the start room once a footprint is touched or 20 moments pass.
+  - This may have been intentionally omitted in ORA so Engineers are less likely to be shot through walls. This could also apply to the southeast corner guard.
+- "Objective met" speech just before victory, and "Objective not met" speech if timer expires.
 
 - https://github.com/JovialFeline/OpenRA/assets/4985264/62361b11-d4eb-4ff1-b6d2-9acb6e65c868
   - Whatever system they have to queue speech is extra obvious here at the end.
