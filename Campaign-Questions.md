@@ -2,7 +2,7 @@ The original missions are designed with some assumptions that are no longer true
 
 ## Tiberian Dawn
 - Engineers could capture landed Chinooks. Should that be retained or swapped for something else, like capturing husks or freeing pilots?
-  - Shows up in Cradle of My Temple (A & B), Deceit, Hostile Takeover, and PSX Special Ops Nod M2.
+  - Shows up in Cradle of My Temple (A & B), Deceit, Hostile Takeover, PSX Special Ops GDI 3, and PSX Special Ops Nod 2.
 - Structures could be captured by one engineer regardless of structure health, which may be important on no-build(ish) missions. This was later changed in Red Alert to the "sabotage" style of capture.
   - Some Nod missions in ORA have key structures set to use this instant capture rule. These include the prison in `nod03a`/`nod03b`, ORCA pad in `nod07c`, and GDI "starter bases" intended to be captured in `nod08a`/`nod08b` and `nod09`.
   - From the to-do list:
